@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#102B78"/>
+  <rect x="0" y="540" width="1200" height="90" fill="#0e2d1f"/>
+  <g transform="translate(96, 110)">
+    <polygon points="44,8 84,80 4,80" fill="white"/>
+    <polygon points="44,30 68,72 20,72" fill="#102B78"/>
+    <polygon points="44,42 58,66 30,66" fill="#1760F5"/>
+    <text x="108" y="64" fill="white" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="700">Acenna</text>
+    <circle cx="292" cy="54" r="7" fill="#1760F5"/>
+  </g>
+  <text x="96" y="290" fill="white" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Institutional Loan Recovery</text>
+  <text x="96" y="360" fill="#86efac" font-family="Georgia, serif" font-style="italic" font-size="48">for Banks &amp; NBFCs across India.</text>
+  <text x="96" y="445" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="26">Field Recovery • Telecalling • Skip Tracing • Settlement Negotiation</text>
+  <text x="96" y="595" fill="#86efac" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">https://acenna.in</text>
+</svg>

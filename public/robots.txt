@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /panel-login
+Disallow: /admin
+
+Sitemap: https://acenna.in/sitemap.xml
