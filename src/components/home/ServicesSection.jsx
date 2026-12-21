@@ -1,6 +1,13 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin, Phone, Search, Handshake, BarChart3 } from 'lucide-react';
-import { SERVICES } from '../../data/siteData';
+import { Link } from "react-router-dom";
+import {
+  ArrowRight,
+  MapPin,
+  Phone,
+  Search,
+  Handshake,
+  BarChart3,
+} from "lucide-react";
+import { SERVICES } from "../../data/siteData";
 
 const iconMap = { MapPin, Phone, Search, Handshake, BarChart3 };
 
@@ -14,7 +21,7 @@ export default function ServicesSection() {
               OUR SERVICES
             </div>
             <h2 className="text-3xl md:text-4xl lg:text-[2.6rem] font-semibold text-[#111827] leading-tight">
-              Five service lines. One<br className="hidden md:block" /> accountable mandate.
+              Six service lines. One <br className="hidden md:block" /> accountable collection partner
             </h2>
           </div>
           <Link
@@ -29,7 +36,7 @@ export default function ServicesSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
           {SERVICES.map((service, index) => {
             const Icon = iconMap[service.icon];
-            const colSpanClass = index < 2 ? 'lg:col-span-3' : 'lg:col-span-2';
+            const colSpanClass = index < 2 ? "lg:col-span-3" : "lg:col-span-2";
             return (
               <div
                 key={service.slug}
@@ -37,10 +44,19 @@ export default function ServicesSection() {
               >
                 <div>
                   <div className="w-11 h-11 rounded-xl bg-[#edf7f1] flex items-center justify-center mb-5">
-                    {Icon && <Icon className="w-5 h-5 text-[#0e3222]" strokeWidth={1.75} />}
+                    {Icon && (
+                      <Icon
+                        className="w-5 h-5 text-[#0e3222]"
+                        strokeWidth={1.75}
+                      />
+                    )}
                   </div>
-                  <h3 className="text-lg font-semibold text-[#111827] mb-2.5">{service.title}</h3>
-                  <p className="text-[#4a5568] text-sm leading-relaxed mb-6">{service.description}</p>
+                  <h3 className="text-lg font-semibold text-[#111827] mb-2.5">
+                    {service.title}
+                  </h3>
+                  <p className="text-[#4a5568] text-sm leading-relaxed mb-6">
+                    {service.description}
+                  </p>
                 </div>
                 <Link
                   to={`/services/${service.slug}`}

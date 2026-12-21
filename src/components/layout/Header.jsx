@@ -7,18 +7,17 @@ const iconMap = { Landmark, Phone, Calendar, Database, Layers, MapPin, Triangle,
 
 function AcennaLogo() {
   return (
-    <Link to="/" className="flex items-center gap-2.5 shrink-0" aria-label="Acenna Technology Solutions - Home">
-      {/* Acenna Triangular Brand Mark */}
-      <svg width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <polygon points="32,6 58,54 6,54" fill="white" />
-        <polygon points="32,21 47,48 17,48" fill="#102B78" />
-        <polygon points="32,29 41,45 23,45" fill="#1760F5" />
-      </svg>
-      <div className="flex items-center gap-1.5">
-        <span className="text-white font-bold text-xl tracking-tight leading-none">Acenna</span>
-        <span className="w-2 h-2 rounded-full bg-[#1760F5] mt-0.5 shrink-0" aria-hidden="true"></span>
-      </div>
-    </Link>
+    <Link
+  to="/"
+  className="flex items-center gap-2.5 shrink-0"
+  aria-label="Acenna Technology Solutions - Home"
+>
+  <img
+    src="/logo/finalLogo.png"
+    alt="Acenna Technology Solutions Logo"
+    className="h-8 w-auto object-contain"
+  />
+</Link>
   );
 }
 

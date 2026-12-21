@@ -9,6 +9,10 @@ import TeamPage from './pages/TeamPage';
 import PanelLoginPage from './pages/PanelLoginPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsPage from './pages/TermsPage';
+import DataPolicyPage from './pages/DataPolicyPage';
+import GrievanceRedressalPage from './pages/GrievanceRedressalPage';
+import PartnersPage from './pages/PartnersPage';
+import LinkedInPage from './pages/LinkedInPage';
 import NotFoundPage from './pages/NotFoundPage';
 import AnalyticsDrivenPage from './pages/analytics-driven-collection/AnalyticsDrivenPage';
 import ServiceLandingPage from './pages/services/ServiceLandingPage';
@@ -49,8 +53,12 @@ export default function App() {
         <Route path="/blog" element={<BlogListPage />} />
         <Route path="/blog/:slug" element={<BlogPostPage />} />
 
-        {/* Legal */}
+        {/* Legal & Policies */}
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+        <Route path="/data-policy" element={<DataPolicyPage />} />
+        <Route path="/grievance-redressal-mechanism" element={<GrievanceRedressalPage />} />
+        <Route path="/partners" element={<PartnersPage />} />
+        <Route path="/linkedin" element={<LinkedInPage />} />
         <Route path="/terms" element={<TermsPage />} />
 
         {/* Fallback */}

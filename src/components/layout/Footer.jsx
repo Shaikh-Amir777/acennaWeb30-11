@@ -1,117 +1,191 @@
 import { Link } from 'react-router-dom';
-import { Mail, MapPin } from 'lucide-react';
-import { SERVICES } from '../../data/siteData';
+import WhatsAppIcon, { WHATSAPP_NUMBER, WHATSAPP_URL } from '../ui/WhatsAppIcon';
 
 const CURRENT_YEAR = new Date().getFullYear();
+
+const WHY_ACENNA_POINTS = [
+  'Experienced Team',
+  'Technology Led Collection',
+  'Extensive Field Presence',
+  'Customized Segmentation',
+  'Analytics Driven Campaigns',
+];
+
+const PANEL_LOGIN_URL = 'https://www.acennacollect.in/auth/login';
+const ANDROID_APP_URL =
+  'https://workdrive.zohoexternal.com/external/70ec763c16b1c322d0e413b71f52ed9263835a4c31cc46e1d34b1270d2a87d62';
 
 export default function Footer() {
   return (
     <footer className="bg-[#102B78] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-          {/* Column 1: Company */}
-          <div>
-            <div className="flex items-center gap-2.5 mb-5">
-              <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-                <polygon points="32,6 58,54 6,54" fill="white" />
-                <polygon points="32,21 47,48 17,48" fill="#102B78" />
-                <polygon points="32,29 41,45 23,45" fill="#1760F5" />
-              </svg>
-              <div className="flex items-center gap-1.5">
-                <span className="font-bold text-lg tracking-tight leading-none">Acenna</span>
-                <span className="w-2 h-2 rounded-full bg-[#1760F5] mt-0.5 shrink-0" aria-hidden="true"></span>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
+          {/* Left Side: WHY ACENNA? & Contact/Address Details */}
+          <div className="lg:col-span-9 grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10">
+            {/* Why Acenna */}
+            <div className="md:col-span-5">
+              <h3 className="font-bold text-lg uppercase tracking-wide text-white mb-5">
+                WHY ACENNA?
+              </h3>
+              <ul className="space-y-3.5 text-sm text-white/90">
+                {WHY_ACENNA_POINTS.map((point) => (
+                  <li key={point} className="flex items-center gap-3">
+                    <span
+                      className="w-3 h-0.5 bg-[#5eead4] shrink-0"
+                      aria-hidden="true"
+                    ></span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Addresses & Contact Info */}
+            <div className="md:col-span-7 space-y-4 text-sm">
+              <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-1 sm:gap-4">
+                <div className="flex items-center sm:w-44 shrink-0">
+                  <span className="font-semibold text-white whitespace-nowrap">
+                    Registered Address
+                  </span>
+                  <span
+                    className="hidden sm:block flex-1 border-b border-dashed border-white/25 ml-3"
+                    aria-hidden="true"
+                  ></span>
+                </div>
+                <p className="text-white/85 sm:text-right leading-relaxed">
+                  2A, Lentin Chambers, Fort, Mumbai 400001
+                </p>
               </div>
-              <span className="text-xs text-white/60 uppercase tracking-wider ml-1">Technology Solutions</span>
-            </div>
-            <p className="text-white/75 text-sm leading-relaxed mb-5">
-              Acenna Technology Solutions is a trusted end-to-end loan recovery partner for banks and NBFCs across India — delivering measurable recovery outcomes through disciplined field operations, telecalling, skip tracing and negotiation.
-            </p>
-            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-3.5 py-1.5 text-xs text-blue-200">
-              <span>Institutional Loan Recovery Partner • India</span>
-            </div>
-          </div>
 
-          {/* Column 2: Services */}
-          <div>
-            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/95 mb-5">Services</h3>
-            <ul className="space-y-3">
-              {SERVICES.map((service) => (
-                <li key={service.slug}>
-                  <Link
-                    to={`/services/${service.slug}`}
-                    className="text-white/75 text-sm hover:text-white transition-colors"
-                  >
-                    {service.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+              <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-1 sm:gap-4">
+                <div className="flex items-center sm:w-44 shrink-0">
+                  <span className="font-semibold text-white whitespace-nowrap">
+                    Operational Address
+                  </span>
+                  <span
+                    className="hidden sm:block flex-1 border-b border-dashed border-white/25 ml-3"
+                    aria-hidden="true"
+                  ></span>
+                </div>
+                <p className="text-white/85 sm:text-right leading-relaxed">
+                  2nd Floor, Krishna Business Park, Opp. Digha Railway Station, Airoli, Navi Mumbai 400708
+                </p>
+              </div>
 
-          {/* Column 3: Company */}
-          <div>
-            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/95 mb-5">Company</h3>
-            <ul className="space-y-3">
-              {[
-                { label: 'Home', path: '/' },
-                { label: 'About', path: '/about' },
-                { label: 'Services', path: '/services/loan-recovery' },
-                { label: 'Technology', path: '/technology' },
-                { label: 'Contact', path: '/contact' },
-              ].map((item) => (
-                <li key={item.path}>
-                  <Link
-                    to={item.path}
-                    className="text-white/75 text-sm hover:text-white transition-colors"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Column 4: Contact */}
-          <div>
-            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/95 mb-5">Contact</h3>
-            <ul className="space-y-3.5 text-white/75 text-sm">
-              <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#60a5fa] shrink-0" />
-                <a href="mailto:info@acenna.in" className="hover:text-white transition-colors">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4">
+                <span className="font-semibold text-white whitespace-nowrap">Email</span>
+                <span
+                  className="hidden sm:block flex-1 border-b border-dashed border-white/25 mx-2"
+                  aria-hidden="true"
+                ></span>
+                <a
+                  href="mailto:info@acenna.in"
+                  className="text-[#5eead4] hover:text-white transition-colors font-medium"
+                >
                   info@acenna.in
                 </a>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <MapPin className="w-4 h-4 text-[#60a5fa] shrink-0" />
-                <span>Pan-India Recovery Operations</span>
-              </li>
-              <li className="pt-1">
-                <Link to="/contact" className="text-blue-200 hover:text-white transition-colors font-medium">
-                  Start the conversation →
-                </Link>
-              </li>
-              <li className="pt-2 flex flex-wrap gap-3 text-xs text-white/65">
-                <Link to="/blog" className="hover:text-white transition-colors">Insights & Blog</Link>
-                <span>•</span>
-                <Link to="/locations/loan-recovery-agency-mumbai" className="hover:text-white transition-colors">Mumbai</Link>
-                <span>•</span>
-                <Link to="/locations/loan-recovery-agency-delhi" className="hover:text-white transition-colors">Delhi</Link>
-              </li>
-            </ul>
+              </div>
+
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4">
+                <span className="font-semibold text-white whitespace-nowrap">Phone</span>
+                <span
+                  className="hidden sm:block flex-1 border-b border-dashed border-white/25 mx-2"
+                  aria-hidden="true"
+                ></span>
+                <a
+                  href="tel:02222657214"
+                  className="text-white/90 hover:text-white transition-colors"
+                >
+                  022-22657214
+                </a>
+              </div>
+
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4">
+                <span className="font-semibold text-white whitespace-nowrap">WhatsApp</span>
+                <span
+                  className="hidden sm:block flex-1 border-b border-dashed border-white/25 mx-2"
+                  aria-hidden="true"
+                ></span>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-[#5eead4] hover:text-white transition-colors font-medium"
+                >
+                  <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                  <span>{WHATSAPP_NUMBER}</span>
+                </a>
+              </div>
+
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4">
+                <span className="font-semibold text-white whitespace-nowrap">
+                  Opening Hours
+                </span>
+                <span
+                  className="hidden sm:block flex-1 border-b border-dashed border-white/25 mx-2"
+                  aria-hidden="true"
+                ></span>
+                <span className="text-white/90">9AM - 7PM Mon - Sat</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Side: Action Buttons */}
+          <div className="lg:col-span-3 flex flex-col items-stretch sm:items-start lg:items-end gap-3.5">
+            <a
+              href={PANEL_LOGIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-64 inline-flex items-center justify-center bg-[#7ee0d6] hover:bg-[#67d4c9] text-[#0b2545] font-bold text-sm tracking-wide uppercase px-6 py-3.5 rounded-full transition-colors shadow-sm"
+            >
+              PANEL LOGIN
+            </a>
+
+            <a
+              href={ANDROID_APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-64 inline-flex items-center justify-center bg-[#00b4d8] hover:bg-[#009ec0] text-white font-semibold text-sm px-6 py-3.5 rounded-full transition-colors shadow-sm"
+            >
+              Android App Download
+            </a>
+
+            <Link
+              to="/linkedin"
+              aria-label="Acenna on LinkedIn"
+              className="w-full sm:w-64 inline-flex items-center justify-center gap-0.5 bg-[#7ee0d6] hover:bg-[#67d4c9] text-[#0f172a] font-bold text-lg px-6 py-2.5 rounded-full transition-colors shadow-sm"
+            >
+              <span>Linked</span>
+              <span className="inline-flex items-center justify-center bg-[#0A66C2] text-white text-sm font-bold px-1.5 py-0.5 rounded-[3px] leading-none">
+                in
+              </span>
+            </Link>
           </div>
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-white/60 text-sm">
-            © {CURRENT_YEAR} Acenna Technology Solutions Pvt. Ltd. All rights reserved.
+        <div className="mt-12 pt-6 border-t border-white/15 flex flex-col md:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+          <p className="text-white/80 font-medium text-center md:text-left">
+            © {CURRENT_YEAR} Acenna Technology Solutions Pvt. Ltd.
           </p>
-          <div className="flex items-center gap-6 text-sm">
-            <Link to="/privacy-policy" className="text-white/60 hover:text-white transition-colors">
-              Privacy Policy
+          <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[#5eead4]">
+            <Link to="/privacy-policy" className="hover:text-white transition-colors">
+              Privacy policy
             </Link>
-            <Link to="/terms" className="text-white/60 hover:text-white transition-colors">
-              Terms & Conditions
+            <span className="text-white/40" aria-hidden="true">|</span>
+            <Link to="/data-policy" className="hover:text-white transition-colors">
+              Data policy
+            </Link>
+            <span className="text-white/40" aria-hidden="true">|</span>
+            <Link
+              to="/grievance-redressal-mechanism"
+              className="hover:text-white transition-colors"
+            >
+              Grievance Redressal Mechanism
+            </Link>
+            <span className="text-white/40" aria-hidden="true">|</span>
+            <Link to="/partners" className="hover:text-white transition-colors">
+              Partners
             </Link>
           </div>
         </div>

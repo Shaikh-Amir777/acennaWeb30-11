@@ -6,7 +6,7 @@ export function OrganizationSchema() {
     '@type': 'Organization',
     name: SITE_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}/favicon.svg`,
+    logo: `${SITE_URL}/logo/finalLogo.png`,
     description: 'Acenna Technology Solutions is a professional loan recovery and debt collection agency serving banks and NBFCs across India.',
     address: {
       '@type': 'PostalAddress',

@@ -24,7 +24,12 @@ export const NAV_ITEMS = [
   },
   { label: 'Technology', path: '/technology' },
   { label: 'Team', path: '/team' },
-  { label: 'Panel Login', path: '/panel-login' },
+  // { label: 'Panel Login', path: '/panel-login' },
+  {
+    label: 'Panel Login',
+    path: 'https://www.acennacollect.in/auth/login',
+    external: true
+  },
 ];
 
 export const SERVICES = [
