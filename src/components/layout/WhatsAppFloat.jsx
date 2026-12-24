@@ -2,24 +2,29 @@ import { useEffect, useState } from 'react';
 import { WHATSAPP_URL } from '../ui/WhatsAppIcon';
 
 export default function WhatsAppFloat() {
-  const [showOnMobile, setShowOnMobile] = useState(false);
+  const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
-      setShowOnMobile(window.scrollY > 150);
+      const scrollThreshold = window.innerHeight * 0.75;
+      setIsVisible(window.scrollY >= scrollThreshold);
     };
 
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener('resize', handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleScroll);
+    };
   }, []);
 
   return (
     <div
       className={`fixed bottom-6 right-6 z-40 group flex items-center transition-all duration-300 ${
-        showOnMobile
+        isVisible
           ? 'opacity-100 translate-y-0 pointer-events-auto'
-          : 'opacity-0 translate-y-4 pointer-events-none sm:opacity-100 sm:translate-y-0 sm:pointer-events-auto'
+          : 'opacity-0 translate-y-4 pointer-events-none'
       }`}
     >
       <div
