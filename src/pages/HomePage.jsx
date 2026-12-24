@@ -1,7 +1,7 @@
 import SEOHead from '../components/seo/SEOHead';
 import { OrganizationSchema, WebSiteSchema } from '../components/seo/StructuredData';
 import HeroSection from '../components/home/HeroSection';
-import ServiceMarquee from '../components/home/ServiceMarquee';
+// import ServiceMarquee from '../components/home/ServiceMarquee';
 import RecoveryStats from '../components/home/RecoveryStats';
 import ServicesSection from '../components/home/ServicesSection';
 import WhoWeServe from '../components/home/WhoWeServe';
@@ -18,7 +18,7 @@ export default function HomePage() {
       <OrganizationSchema />
       <WebSiteSchema />
       <HeroSection />
-      <ServiceMarquee />
+      {/* <ServiceMarquee /> */}
       <RecoveryStats />
       <ServicesSection />
       <WhoWeServe />
