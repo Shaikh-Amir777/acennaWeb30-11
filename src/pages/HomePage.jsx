@@ -4,7 +4,6 @@ import HeroSection from '../components/home/HeroSection';
 import ServiceMarquee from '../components/home/ServiceMarquee';
 import RecoveryStats from '../components/home/RecoveryStats';
 import ServicesSection from '../components/home/ServicesSection';
-import RecoveryCalculator from '../components/home/RecoveryCalculator';
 import WhoWeServe from '../components/home/WhoWeServe';
 import PartnershipCTA from '../components/home/PartnershipCTA';
 
@@ -22,7 +21,6 @@ export default function HomePage() {
       <ServiceMarquee />
       <RecoveryStats />
       <ServicesSection />
-      <RecoveryCalculator />
       <WhoWeServe />
       <PartnershipCTA />
     </>

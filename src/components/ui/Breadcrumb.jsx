@@ -6,7 +6,7 @@ export default function Breadcrumb({ items }) {
     <nav aria-label="Breadcrumb" className="py-4">
       <ol className="flex items-center gap-2 text-sm text-gray-500 flex-wrap">
         <li>
-          <Link to="/" className="flex items-center gap-1 hover:text-forest transition-colors">
+          <Link to="/" className="flex items-center gap-1 hover:text-[#386CFE] transition-colors">
             <Home className="w-4 h-4" />
             <span>Home</span>
           </Link>
@@ -15,7 +15,7 @@ export default function Breadcrumb({ items }) {
           <li key={index} className="flex items-center gap-2">
             <ChevronRight className="w-4 h-4 text-gray-400" />
             {item.path ? (
-              <Link to={item.path} className="hover:text-forest transition-colors">
+              <Link to={item.path} className="hover:text-[#386CFE] transition-colors">
                 {item.label}
               </Link>
             ) : (

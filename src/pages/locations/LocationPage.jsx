@@ -14,7 +14,7 @@ export default function LocationPage({ citySlug }) {
     return (
       <div className="section-container py-20 text-center">
         <h1 className="text-3xl font-bold text-gray-900 mb-4">Location Not Found</h1>
-        <Link to="/" className="text-forest font-medium">Return to Home</Link>
+        <Link to="/" className="text-[#386CFE] font-medium">Return to Home</Link>
       </div>
     );
   }
@@ -46,7 +46,7 @@ export default function LocationPage({ citySlug }) {
 
           <div className="grid lg:grid-cols-12 gap-10 items-center mb-14">
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 bg-[#edf7f1] text-[#1a4731] text-xs font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-5">
+              <div className="inline-flex items-center gap-2 bg-[#eff4ff] text-[#102B78] text-xs font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-5">
                 <MapPin className="w-3.5 h-3.5" />
                 {location.hubType} • {location.state}
               </div>
@@ -78,9 +78,9 @@ export default function LocationPage({ citySlug }) {
             <div className="grid md:grid-cols-2 gap-4">
               {SERVICES.map((service) => (
                 <div key={service.slug} className="flex items-start gap-3 bg-gray-50 rounded-xl p-4 border border-gray-100">
-                  <CheckCircle2 className="w-5 h-5 text-forest shrink-0 mt-0.5" strokeWidth={1.5} />
+                  <CheckCircle2 className="w-5 h-5 text-[#386CFE] shrink-0 mt-0.5" strokeWidth={1.5} />
                   <div>
-                    <Link to={`/services/${service.slug}`} className="text-gray-900 font-medium text-sm hover:text-forest transition-colors">
+                    <Link to={`/services/${service.slug}`} className="text-gray-900 font-medium text-sm hover:text-[#386CFE] transition-colors">
                       {service.title}
                     </Link>
                     <p className="text-gray-500 text-xs mt-1">{service.description}</p>
@@ -102,8 +102,8 @@ export default function LocationPage({ citySlug }) {
           </div>
 
           {/* Compliance */}
-          <div className="max-w-4xl mb-12 bg-[#edf7f1] border border-[#d1eadc] rounded-2xl p-6 flex items-start gap-4">
-            <ShieldCheck className="w-6 h-6 text-[#0e3222] shrink-0 mt-0.5" />
+          <div className="max-w-4xl mb-12 bg-[#eff4ff] border border-[#386CFE]/25 rounded-2xl p-6 flex items-start gap-4">
+            <ShieldCheck className="w-6 h-6 text-[#102B78] shrink-0 mt-0.5" />
             <div>
               <h3 className="font-semibold text-gray-900 mb-1">Compliant &amp; Documented Operations in {location.city}</h3>
               <p className="text-sm text-gray-700 leading-relaxed">
@@ -125,7 +125,7 @@ export default function LocationPage({ citySlug }) {
               </div>
               <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
                 <div className="flex items-center gap-3 mb-3">
-                  <Phone className="w-5 h-5 text-green-600" />
+                  <Phone className="w-5 h-5 text-[#386CFE]" />
                   <h3 className="font-semibold text-gray-900">NBFCs</h3>
                 </div>
                 <p className="text-gray-600 text-sm">Non-banking financial companies managing consumer finance and retail portfolios across {location.state}.</p>
@@ -151,7 +151,7 @@ export default function LocationPage({ citySlug }) {
             <h2 className="text-xl font-bold text-gray-900 mb-4">Other Service Locations Across India</h2>
             <div className="flex flex-wrap gap-2">
               {LOCATIONS.filter((l) => l.slug !== slug).map((l) => (
-                <Link key={l.slug} to={`/locations/loan-recovery-agency-${l.slug}`} className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-forest hover:text-white transition-colors">
+                <Link key={l.slug} to={`/locations/loan-recovery-agency-${l.slug}`} className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#386CFE] hover:text-white transition-colors">
                   {l.city}
                 </Link>
               ))}
@@ -159,10 +159,10 @@ export default function LocationPage({ citySlug }) {
           </div>
 
           {/* CTA */}
-          <div className="bg-[#0e2d1f] rounded-3xl p-10 md:p-14 text-center">
+          <div className="bg-gradient-to-br from-[#0b1f54] via-[#102B78] to-[#1748b8] rounded-3xl p-10 md:p-14 text-center">
             <h2 className="text-3xl font-bold text-white mb-4">Get in touch for recovery in {location.city}.</h2>
             <p className="text-white/80 max-w-xl mx-auto mb-6">Share your portfolio requirements and we'll design a structured, compliant recovery approach for your {location.city} accounts.</p>
-            <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-[#0e2d1f] px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition-colors">
+            <Link to="/contact" className="inline-flex items-center gap-2 bg-[#386CFE] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#2558e8] transition-colors shadow-lg shadow-[#0b1f54]/25 border border-white/15">
               Talk to Us <ArrowRight className="w-5 h-5" />
             </Link>
           </div>

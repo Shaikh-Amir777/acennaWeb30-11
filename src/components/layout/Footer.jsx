@@ -31,7 +31,7 @@ export default function Footer() {
                 {WHY_ACENNA_POINTS.map((point) => (
                   <li key={point} className="flex items-center gap-3">
                     <span
-                      className="w-3 h-0.5 bg-[#5eead4] shrink-0"
+                      className="w-3 h-0.5 bg-[#04ACFE] shrink-0"
                       aria-hidden="true"
                     ></span>
                     <span>{point}</span>
@@ -80,7 +80,7 @@ export default function Footer() {
                 ></span>
                 <a
                   href="mailto:info@acenna.in"
-                  className="text-[#5eead4] hover:text-white transition-colors font-medium"
+                  className="text-[#67ccff] hover:text-white transition-colors font-medium"
                 >
                   info@acenna.in
                 </a>
@@ -110,7 +110,7 @@ export default function Footer() {
                   href={WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-[#5eead4] hover:text-white transition-colors font-medium"
+                  className="inline-flex items-center gap-1.5 text-[#67ccff] hover:text-white transition-colors font-medium"
                 >
                   <WhatsAppIcon className="w-4 h-4 shrink-0" />
                   <span>{WHATSAPP_NUMBER}</span>
@@ -136,7 +136,7 @@ export default function Footer() {
               href={PANEL_LOGIN_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-64 inline-flex items-center justify-center bg-[#7ee0d6] hover:bg-[#67d4c9] text-[#0b2545] font-bold text-sm tracking-wide uppercase px-6 py-3.5 rounded-full transition-colors shadow-sm"
+              className="w-full sm:w-64 inline-flex items-center justify-center bg-[#386CFE] hover:bg-[#2558e8] text-white font-bold text-sm tracking-wide uppercase px-6 py-3.5 rounded-full transition-colors shadow-sm shadow-[#386CFE]/30"
             >
               PANEL LOGIN
             </a>
@@ -145,7 +145,7 @@ export default function Footer() {
               href={ANDROID_APP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-64 inline-flex items-center justify-center bg-[#00b4d8] hover:bg-[#009ec0] text-white font-semibold text-sm px-6 py-3.5 rounded-full transition-colors shadow-sm"
+              className="w-full sm:w-64 inline-flex items-center justify-center bg-[#04ACFE] hover:bg-[#0396e0] text-[#0b1f54] font-semibold text-sm px-6 py-3.5 rounded-full transition-colors shadow-sm"
             >
               Android App Download
             </a>
@@ -153,7 +153,7 @@ export default function Footer() {
             <Link
               to="/linkedin"
               aria-label="Acenna on LinkedIn"
-              className="w-full sm:w-64 inline-flex items-center justify-center gap-0.5 bg-[#7ee0d6] hover:bg-[#67d4c9] text-[#0f172a] font-bold text-lg px-6 py-2.5 rounded-full transition-colors shadow-sm"
+              className="w-full sm:w-64 inline-flex items-center justify-center gap-0.5 bg-white hover:bg-blue-50 text-[#0f172a] font-bold text-lg px-6 py-2.5 rounded-full transition-colors shadow-sm"
             >
               <span>Linked</span>
               <span className="inline-flex items-center justify-center bg-[#0A66C2] text-white text-sm font-bold px-1.5 py-0.5 rounded-[3px] leading-none">
@@ -168,7 +168,7 @@ export default function Footer() {
           <p className="text-white/80 font-medium text-center md:text-left">
             © {CURRENT_YEAR} Acenna Technology Solutions Pvt. Ltd.
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[#5eead4]">
+          <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[#67ccff]">
             <Link to="/privacy-policy" className="hover:text-white transition-colors">
               Privacy policy
             </Link>

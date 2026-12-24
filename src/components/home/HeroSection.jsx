@@ -18,14 +18,14 @@ export default function HeroSection() {
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Content */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 bg-[#edf7f1] text-[#1a4731] text-[11px] font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-[0.12em] border border-[#d1eadc]">
+            <div className="inline-flex items-center gap-2 bg-[#eff4ff] text-[#102B78] text-[11px] font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-[0.12em] border border-[#386CFE]/25">
               {/* RECOVERY FOR BANKS &amp; NBFCS */}
               RECOVERY SOLUTIONS FOR BANKS, NBFCs &amp; FINTECHS
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-[2.6rem] font-semibold leading-[1.12] tracking-tight text-[#111827]">
               {/* Turn written-off portfolios into{' '} */}
               Smarter Collections. Stronger Recoveries.{' '}
-              <span className="text-[#1e5c3e] italic font-['Playfair_Display',Georgia,serif] font-medium">
+              <span className="text-[#386CFE] italic font-['Playfair_Display',Georgia,serif] font-medium">
                 {/* recovered revenue. */}
                 Better Customer Experiences.
               </span>
@@ -37,7 +37,7 @@ export default function HeroSection() {
               <Link
                 to="/contact"
                 onClick={() => trackCTA('hero_partner_with_us')}
-                className="inline-flex items-center gap-2 bg-[#0e3222] text-white px-6 py-3.5 rounded-full text-sm font-semibold hover:bg-[#174a33] transition-colors shadow-sm"
+                className="inline-flex items-center gap-2 bg-[#386CFE] text-white px-6 py-3.5 rounded-full text-sm font-semibold hover:bg-[#2558e8] transition-colors shadow-sm shadow-[#386CFE]/25"
               >
                 Partner with us
                 <ArrowRight className="w-4 h-4" />
@@ -45,7 +45,7 @@ export default function HeroSection() {
               <Link
                 to="/services/loan-recovery"
                 onClick={() => trackCTA('hero_explore_services')}
-                className="inline-flex items-center gap-2 bg-white border border-gray-200 text-[#1f2937] px-6 py-3.5 rounded-full text-sm font-medium hover:border-[#0e3222] hover:text-[#0e3222] transition-colors"
+                className="inline-flex items-center gap-2 bg-white border border-gray-200 text-[#1f2937] px-6 py-3.5 rounded-full text-sm font-medium hover:border-[#386CFE] hover:text-[#386CFE] transition-colors"
               >
                 Explore our services
               </Link>
@@ -66,11 +66,11 @@ export default function HeroSection() {
               />
               {/* Bottom Overlay Card matching screenshot */}
               {/* <div className="absolute inset-x-4 bottom-4 bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-lg border border-white/60">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#1e5c3e] mb-1">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#386CFE] mb-1">
                   Written-Off Account Recovery
                 </p>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-2xl sm:text-3xl font-bold text-[#0e3222]">20–50%</span>
+                  <span className="text-2xl sm:text-3xl font-bold text-[#102B78]">20–50%</span>
                 </div>
                 <p className="text-xs text-gray-500 mt-1">
                   Illustrative recovery rates achieved across stressed retail books*
@@ -86,7 +86,7 @@ export default function HeroSection() {
             {HERO_STATS.map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-2xl border-[1.5px] border-[#1760F5] bg-white px-4 py-5 text-center shadow-xs hover:border-[#102B78] hover:shadow-sm transition-all"
+                className="rounded-2xl border-[1.5px] border-[#386CFE] bg-white px-4 py-5 text-center shadow-xs hover:border-[#102B78] hover:shadow-sm transition-all"
               >
                 <p className="text-2xl sm:text-3xl font-bold text-[#102B78] tracking-tight">
                   {stat.value}

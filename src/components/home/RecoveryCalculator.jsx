@@ -24,7 +24,7 @@ export default function RecoveryCalculator() {
     <section className="py-16 lg:py-20 bg-white">
       <div className="section-container">
         <div className="mb-10">
-          <div className="inline-flex items-center bg-[#edf7f1] text-[#1a4731] text-[11px] font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-[0.12em] border border-[#d1eadc] mb-4">
+          <div className="inline-flex items-center bg-[#eff4ff] text-[#102B78] text-[11px] font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-[0.12em] border border-[#386CFE]/25 mb-4">
             ILLUSTRATIVE RECOVERY ESTIMATE
           </div>
           <h2 className="text-3xl md:text-4xl font-semibold text-[#111827] leading-tight">
@@ -48,7 +48,7 @@ export default function RecoveryCalculator() {
                       onClick={() => setSelectedType(i)}
                       className={`px-4 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer ${
                         selectedType === i
-                          ? 'bg-[#edf7f1] text-[#0e3222] border border-[#0e3222]/30 shadow-xs font-semibold'
+                          ? 'bg-[#eff4ff] text-[#102B78] border border-[#386CFE]/40 shadow-xs font-semibold'
                           : 'bg-white text-gray-600 border border-gray-200 hover:border-gray-300'
                       }`}
                     >
@@ -63,7 +63,7 @@ export default function RecoveryCalculator() {
                   <label htmlFor="portfolio-size-slider" className="text-xs font-semibold uppercase tracking-wider text-gray-500">
                     Estimated overdue portfolio size
                   </label>
-                  <span className="font-bold text-[#0e3222] text-base">₹{portfolioSize} Cr</span>
+                  <span className="font-bold text-[#102B78] text-base">₹{portfolioSize} Cr</span>
                 </div>
                 <input
                   id="portfolio-size-slider"
@@ -84,9 +84,9 @@ export default function RecoveryCalculator() {
             </div>
 
             {/* Right - Output */}
-            <div className="lg:col-span-6 bg-[#0e2d1f] rounded-2xl p-7 sm:p-8 text-white">
+            <div className="lg:col-span-6 bg-[#102B78] rounded-2xl p-7 sm:p-8 text-white">
               <div className="flex items-center justify-between gap-2 mb-4">
-                <p className="text-xs uppercase tracking-wider text-green-300 font-semibold">
+                <p className="text-xs uppercase tracking-wider text-sky-200 font-semibold">
                   Illustrative Recovery Range
                 </p>
                 <span className="text-xs bg-white/10 text-white/90 px-3 py-1 rounded-full">
@@ -99,7 +99,7 @@ export default function RecoveryCalculator() {
                   <p className="text-white/70 text-sm mt-1">Indicative recovery rate on overdue book</p>
                 </div>
                 <div className="border-t border-white/15 pt-5">
-                  <p className="text-xs uppercase tracking-wider text-green-300 font-semibold mb-1.5">
+                  <p className="text-xs uppercase tracking-wider text-sky-200 font-semibold mb-1.5">
                     Potential Realization (₹{portfolioSize} Cr book)
                   </p>
                   <p className="text-2xl sm:text-3xl font-bold">₹{lowRealization} Cr – ₹{highRealization} Cr</p>

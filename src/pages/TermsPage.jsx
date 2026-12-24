@@ -19,7 +19,7 @@ export default function TermsPage() {
               <h2 className="text-xl font-semibold text-gray-900 mt-8 mb-3">Intellectual Property</h2>
               <p>All content on this website, including text, graphics, logos and design elements, is the property of Acenna Technology Solutions and is protected by applicable intellectual property laws.</p>
               <h2 className="text-xl font-semibold text-gray-900 mt-8 mb-3">Contact</h2>
-              <p>For questions about these Terms & Conditions, contact us at <a href="mailto:info@acenna.in" className="text-forest">info@acenna.in</a>.</p>
+              <p>For questions about these Terms & Conditions, contact us at <a href="mailto:info@acenna.in" className="text-[#386CFE]">info@acenna.in</a>.</p>
             </div>
           </div>
         </div>

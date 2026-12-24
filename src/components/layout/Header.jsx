@@ -191,7 +191,7 @@ export default function Header() {
                       onClick={() => toggleDropdown(item.label)}
                       className={`flex items-center gap-1.5 px-3 xl:px-4 py-2 rounded-full text-[13px] xl:text-[14px] font-medium whitespace-nowrap transition-all duration-200 cursor-pointer ${
                         isOpen || active
-                          ? 'bg-[#1760F5] text-white'
+                          ? 'bg-[#386CFE] text-white'
                           : 'text-white/90 hover:text-white hover:bg-white/10'
                       }`}
                       aria-expanded={isOpen}
@@ -215,7 +215,7 @@ export default function Header() {
                   onClick={closeAll}
                   className={`px-3 xl:px-4 py-2 rounded-full text-[13px] xl:text-[14px] font-medium whitespace-nowrap transition-all duration-200 ${
                     isActive(item.path)
-                      ? 'bg-[#1760F5] text-white'
+                      ? 'bg-[#386CFE] text-white'
                       : 'text-white/90 hover:text-white hover:bg-white/10'
                   }`}
                 >
@@ -228,7 +228,7 @@ export default function Header() {
           {/* Right: Talk to Us CTA */}
           <Link
             to="/contact"
-            className="hidden lg:inline-flex items-center gap-2 bg-[#1760F5] text-white px-4 xl:px-5 py-2.5 rounded-full text-[13px] xl:text-[14px] font-medium whitespace-nowrap hover:bg-blue-500 transition-colors shrink-0"
+            className="hidden lg:inline-flex items-center gap-2 bg-[#386CFE] text-white px-4 xl:px-5 py-2.5 rounded-full text-[13px] xl:text-[14px] font-medium whitespace-nowrap hover:bg-[#2558e8] transition-colors shrink-0 shadow-sm shadow-[#386CFE]/30"
           >
             Talk to Us
             <ArrowRight className="w-4 h-4" />
@@ -261,7 +261,7 @@ export default function Header() {
                       type="button"
                       onClick={() => setMobileAccordion(isExpanded ? null : item.label)}
                       className={`flex items-center justify-between w-full px-4 py-3 rounded-xl transition-colors text-[15px] font-medium ${
-                        active ? 'bg-[#1760F5] text-white' : 'text-white/90 hover:text-white hover:bg-white/10'
+                        active ? 'bg-[#386CFE] text-white' : 'text-white/90 hover:text-white hover:bg-white/10'
                       }`}
                       aria-expanded={isExpanded}
                     >
@@ -307,7 +307,7 @@ export default function Header() {
                   to={item.path}
                   onClick={() => setMobileOpenForPath(null)}
                   className={`block px-4 py-3 rounded-xl text-[15px] font-medium transition-colors ${
-                    isActive(item.path) ? 'bg-[#1760F5] text-white' : 'text-white/90 hover:text-white hover:bg-white/10'
+                    isActive(item.path) ? 'bg-[#386CFE] text-white' : 'text-white/90 hover:text-white hover:bg-white/10'
                   }`}
                 >
                   {item.label}
@@ -318,7 +318,7 @@ export default function Header() {
               <Link
                 to="/contact"
                 onClick={() => setMobileOpenForPath(null)}
-                className="flex items-center justify-center gap-2 bg-[#1760F5] text-white px-5 py-3 rounded-full text-[15px] font-medium hover:bg-blue-500 transition-colors"
+                className="flex items-center justify-center gap-2 bg-[#386CFE] text-white px-5 py-3 rounded-full text-[15px] font-medium hover:bg-[#2558e8] transition-colors"
               >
                 Talk to Us
                 <ArrowRight className="w-4 h-4" />

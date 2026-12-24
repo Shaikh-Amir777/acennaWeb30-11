@@ -27,26 +27,26 @@ export default function LinkedInPage() {
 
             <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100 space-y-4 mb-8">
               <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-forest shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#386CFE] shrink-0 mt-0.5" />
                 <div className="text-sm text-gray-600">
                   <p className="font-semibold text-gray-900">Operational Address</p>
                   <p>2nd Floor, Krishna Business Park, Opp. Digha Railway Station, Airoli, Navi Mumbai 400708</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-forest shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-[#386CFE] shrink-0 mt-0.5" />
                 <div className="text-sm text-gray-600">
                   <p className="font-semibold text-gray-900">Email</p>
-                  <a href="mailto:info@acenna.in" className="text-forest hover:underline">
+                  <a href="mailto:info@acenna.in" className="text-[#386CFE] hover:underline">
                     info@acenna.in
                   </a>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Phone className="w-5 h-5 text-forest shrink-0 mt-0.5" />
+                <Phone className="w-5 h-5 text-[#386CFE] shrink-0 mt-0.5" />
                 <div className="text-sm text-gray-600">
                   <p className="font-semibold text-gray-900">Phone</p>
-                  <a href="tel:02222657214" className="text-forest hover:underline">
+                  <a href="tel:02222657214" className="text-[#386CFE] hover:underline">
                     022-22657214
                   </a>
                 </div>

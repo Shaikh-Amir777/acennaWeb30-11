@@ -2,10 +2,10 @@
 
 @theme {
   --color-navy: #102B78;
-  --color-navy-light: #1760F5;
-  --color-forest: #1a3a2a;
-  --color-forest-light: #1e4d35;
-  --color-mint: #e8f5e9;
+  --color-navy-light: #386CFE;
+  --color-logo-blue: #386CFE;
+  --color-logo-blue-dark: #2558e8;
+  --color-logo-sky: #04ACFE;
   --color-off-white: #f8f9fa;
   --color-text-dark: #3C475B;
   --color-text-body: #4a5568;
@@ -31,13 +31,13 @@
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center gap-2 bg-forest text-white px-6 py-3 rounded-lg font-medium transition-all duration-200 hover:bg-forest-light;
+    @apply inline-flex items-center gap-2 bg-[#386CFE] text-white px-6 py-3 rounded-lg font-medium transition-all duration-200 hover:bg-[#2558e8] shadow-sm shadow-[#386CFE]/25;
   }
   .btn-outline {
-    @apply inline-flex items-center gap-2 border border-gray-300 text-gray-700 px-6 py-3 rounded-lg font-medium transition-all duration-200 hover:border-forest hover:text-forest;
+    @apply inline-flex items-center gap-2 border border-gray-300 text-gray-700 px-6 py-3 rounded-lg font-medium transition-all duration-200 hover:border-[#386CFE] hover:text-[#386CFE];
   }
   .btn-navy {
-    @apply inline-flex items-center gap-2 bg-navy-light text-white px-5 py-2.5 rounded-full font-medium transition-all duration-200 hover:bg-blue-600;
+    @apply inline-flex items-center gap-2 bg-[#386CFE] text-white px-5 py-2.5 rounded-full font-medium transition-all duration-200 hover:bg-[#2558e8];
   }
   .section-container {
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
@@ -90,7 +90,7 @@ input[type="range"]::-webkit-slider-thumb {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #1a3a2a;
+  background: #386CFE;
   cursor: pointer;
   border: 3px solid white;
   box-shadow: 0 2px 6px rgba(0,0,0,0.2);
@@ -100,7 +100,7 @@ input[type="range"]::-moz-range-thumb {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #1a3a2a;
+  background: #386CFE;
   cursor: pointer;
   border: 3px solid white;
   box-shadow: 0 2px 6px rgba(0,0,0,0.2);

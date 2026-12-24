@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
               <h2 className="text-xl font-semibold text-gray-900 mt-8 mb-3">Data Security</h2>
               <p>We implement appropriate technical and organizational measures to protect the information we collect against unauthorized access, alteration, disclosure or destruction.</p>
               <h2 className="text-xl font-semibold text-gray-900 mt-8 mb-3">Contact Us</h2>
-              <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:info@acenna.in" className="text-forest">info@acenna.in</a>.</p>
+              <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:info@acenna.in" className="text-[#386CFE]">info@acenna.in</a>.</p>
             </div>
           </div>
         </div>

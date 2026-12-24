@@ -2,7 +2,7 @@ import { WHATSAPP_URL } from '../ui/WhatsAppIcon';
 
 export default function WhatsAppFloat() {
   return (
-    <div className="fixed bottom-6 right-6 z-40 group flex items-center">
+    <div className="fixed bottom-24 right-6 z-40 group flex items-center">
       <div
         className="hidden sm:block mr-3 px-3 py-1.5 rounded-lg bg-[#0f172a]/95 backdrop-blur-sm text-white text-xs font-medium shadow-lg border border-white/10 whitespace-nowrap opacity-0 translate-x-2 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200"
         role="tooltip"

@@ -15,6 +15,7 @@ import {
   FileText,
   Users,
   ShieldCheck,
+  MessageSquare,
 } from "lucide-react";
 import SEOHead from "../../components/seo/SEOHead";
 import {
@@ -38,6 +39,7 @@ const iconMap = {
   CreditCard,
   FileText,
   Users,
+  MessageSquare,
 };
 
 const serviceContent = {
@@ -337,23 +339,44 @@ const serviceContent = {
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
     imageAlt:
       "Urban commercial district representing Pan-India field recovery operations",
-    h1: "Disciplined field recovery operations across India.",
+    h1: "Structured field recovery with accountability at every step.",
     intro:
-      "Acenna's trained recovery specialists conduct verified borrower visits across major Indian cities — with respectful conduct, GPS-tracked verification and documented outcomes.",
+      "Acenna supports banks and NBFCs through organised field recovery operations, with trained field representatives, professional borrower engagement, systematic follow-ups and documented visit outcomes.",
     sections: [
       {
         title: "How Field Recovery Works",
-        content:
-          "Each field visit is routed analytically, GPS-tracked and digitally logged. Our field specialists follow strict behavioral and compliance protocols to engage borrowers respectfully and document every outcome.",
+        steps: [
+          {
+            title: "Assignment & Allocation",
+            description:
+              "Assigned accounts are allocated to field representatives based on client instructions, location and operational requirements.",
+          },
+          {
+            title: "Field Visit & Borrower Engagement",
+            description:
+              "Representatives conduct visits and communicate professionally with borrowers, following applicable guidelines and client instructions.",
+          },
+          {
+            title: "Visit Updates & Documentation",
+            description:
+              "Visit outcomes, borrower responses and relevant follow-up requirements are recorded through the applicable reporting process.",
+          },
+          {
+            title: "Follow-up & Reporting",
+            description:
+              "Further action is coordinated based on visit outcomes, client-defined escalation procedures and reporting requirements.",
+          },
+        ],
       },
     ],
     features: [
-      "Trained field recovery specialists",
-      "GPS-tracked verified visits",
-      "Digital documentation",
-      "Respectful borrower engagement",
-      "Pan-India field presence",
-      "Real-time agent monitoring",
+      "Trained Field Representatives",
+      "Visit Tracking & Verification",
+      "Documented Visit Outcomes",
+      "Professional & Respectful Engagement",
+      "Field Operations Across Service Locations",
+      "Field Activity Monitoring",
+      "Client-defined escalation and reporting",
     ],
     faqs: [
       {
@@ -555,6 +578,37 @@ const serviceContent = {
       },
     ],
   },
+  "omnichannel-engagement": {
+    icon: "MessageSquare",
+    image:
+      "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80",
+    imageAlt: "Coordinated omnichannel borrower engagement across SMS, Voice, IVR and WhatsApp",
+    h1: "Coordinated omnichannel engagement for borrower communication.",
+    intro:
+      "Coordinated borrower communication through SMS, Voice, IVR and WhatsApp, using approved communication channels and client-authorised strategies.",
+    sections: [
+      {
+        title: "Structured Multi-Channel Outreach",
+        content:
+          "Acenna orchestrates reminders, follow-ups and engagement touchpoints across approved SMS, Voice, IVR and WhatsApp channels aligned with client-authorised workflows and compliance guidelines.",
+      },
+    ],
+    features: [
+      "SMS reminders and follow-ups",
+      "Voice and IVR outreach",
+      "Approved WhatsApp engagement",
+      "Client-authorised communication strategies",
+      "Coordinated channel sequencing",
+      "Documented interaction tracking",
+    ],
+    faqs: [
+      {
+        question: "Which channels are supported under Omnichannel Engagement?",
+        answer:
+          "Omnichannel Engagement coordinates borrower communication across SMS, Voice, IVR and WhatsApp using approved communication channels and client-authorised strategies.",
+      },
+    ],
+  },
 };
 
 export default function ServiceLandingPage() {
@@ -568,7 +622,7 @@ export default function ServiceLandingPage() {
         <h1 className="text-3xl font-bold text-gray-900 mb-4">
           Service Not Found
         </h1>
-        <Link to="/" className="text-forest font-medium">
+        <Link to="/" className="text-[#386CFE] font-medium">
           Return to Home
         </Link>
       </div>
@@ -609,8 +663,8 @@ export default function ServiceLandingPage() {
 
           <div className="grid lg:grid-cols-12 gap-10 items-center mb-14">
             <div className="lg:col-span-7">
-              <div className="w-14 h-14 rounded-2xl bg-[#edf7f1] flex items-center justify-center mb-6">
-                <Icon className="w-7 h-7 text-[#0e3222]" strokeWidth={1.75} />
+              <div className="w-14 h-14 rounded-2xl bg-[#eff4ff] flex items-center justify-center mb-6">
+                <Icon className="w-7 h-7 text-[#102B78]" strokeWidth={1.75} />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
                 {content.h1}
@@ -648,7 +702,7 @@ export default function ServiceLandingPage() {
                   className="flex items-start gap-3 bg-gray-50 rounded-xl p-4 border border-gray-100"
                 >
                   <CheckCircle2
-                    className="w-5 h-5 text-[#0e3222] shrink-0 mt-0.5"
+                    className="w-5 h-5 text-[#102B78] shrink-0 mt-0.5"
                     strokeWidth={1.75}
                   />
                   <span className="text-gray-700 text-sm font-medium">{f}</span>
@@ -664,16 +718,40 @@ export default function ServiceLandingPage() {
                 <h2 className="text-2xl font-bold text-gray-900 mb-4">
                   {section.title}
                 </h2>
-                <p className="text-gray-600 leading-relaxed">
-                  {section.content}
-                </p>
+                {section.content && (
+                  <p className="text-gray-600 leading-relaxed">
+                    {section.content}
+                  </p>
+                )}
+                {section.steps && (
+                  <ol className="grid md:grid-cols-2 gap-4 mt-2">
+                    {section.steps.map((step, index) => (
+                      <li
+                        key={step.title}
+                        className="flex items-start gap-4 bg-gray-50 rounded-2xl p-5 border border-gray-100"
+                      >
+                        <span className="w-8 h-8 rounded-full bg-[#eff4ff] text-[#102B78] text-sm font-bold flex items-center justify-center shrink-0 mt-0.5">
+                          {index + 1}
+                        </span>
+                        <div>
+                          <h3 className="text-base font-semibold text-gray-900 mb-1.5">
+                            {step.title}
+                          </h3>
+                          <p className="text-gray-600 text-sm leading-relaxed">
+                            {step.description}
+                          </p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                )}
               </div>
             ))}
           </div>
 
           {/* Compliance Block */}
-          <div className="max-w-4xl mb-14 bg-[#edf7f1] border border-[#d1eadc] rounded-2xl p-6 flex items-start gap-4">
-            <ShieldCheck className="w-6 h-6 text-[#0e3222] shrink-0 mt-0.5" />
+          <div className="max-w-4xl mb-14 bg-[#eff4ff] border border-[#386CFE]/25 rounded-2xl p-6 flex items-start gap-4">
+            <ShieldCheck className="w-6 h-6 text-[#102B78] shrink-0 mt-0.5" />
             <div>
               <h3 className="font-semibold text-gray-900 mb-1">
                 Governance, Security &amp; Lawful Conduct
@@ -723,7 +801,7 @@ export default function ServiceLandingPage() {
                     <Link
                       key={s.slug}
                       to={`/services/${s.slug}`}
-                      className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#0e3222] hover:text-white transition-colors"
+                      className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#386CFE] hover:text-white transition-colors"
                     >
                       {s.title}
                     </Link>
@@ -737,7 +815,7 @@ export default function ServiceLandingPage() {
              
               {/* <div className=" width-100 flex flex-wrap gap-2">
                 {LOCATIONS.slice(0, 11).map((loc) => (
-                  <Link key={loc.slug} to={`/locations/loan-recovery-agency-${loc.slug}`} className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#0e3222] hover:text-white transition-colors">
+                  <Link key={loc.slug} to={`/locations/loan-recovery-agency-${loc.slug}`} className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#386CFE] hover:text-white transition-colors">
                     {loc.city}
                   </Link>
                 ))}
@@ -753,7 +831,7 @@ export default function ServiceLandingPage() {
                       <Link
                         key={loc.slug}
                         to={`/locations/loan-recovery-agency-${loc.slug}`}
-                        className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#0e3222] hover:text-white"
+                        className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
                       >
                         {loc.city}
                       </Link>
@@ -770,7 +848,7 @@ export default function ServiceLandingPage() {
                         key={`duplicate-${loc.slug}`}
                         to={`/locations/loan-recovery-agency-${loc.slug}`}
                         tabIndex={-1}
-                        className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#0e3222] hover:text-white"
+                        className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
                       >
                         {loc.city}
                       </Link>
@@ -780,7 +858,7 @@ export default function ServiceLandingPage() {
               </div>
 
           {/* CTA */}
-          <div className="bg-[#0e2d1f] rounded-3xl p-10 md:p-14 text-center">
+          <div className="bg-gradient-to-br from-[#0b1f54] via-[#102B78] to-[#1748b8] rounded-3xl p-10 md:p-14 text-center">
             <h2 className="text-3xl font-bold text-white mb-4">
               Discuss your recovery requirements.
             </h2>
@@ -790,7 +868,7 @@ export default function ServiceLandingPage() {
             </p>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 bg-white text-[#0e2d1f] px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition-colors"
+              className="inline-flex items-center gap-2 bg-[#386CFE] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#2558e8] transition-colors shadow-lg shadow-[#0b1f54]/25 border border-white/15"
             >
               Talk to Us <ArrowRight className="w-5 h-5" />
             </Link>

@@ -26,13 +26,13 @@ export default function GrievanceRedressalPage() {
               <ul className="list-disc pl-6 space-y-2">
                 <li>
                   <strong>Email:</strong>{' '}
-                  <a href="mailto:info@acenna.in" className="text-forest hover:underline">
+                  <a href="mailto:info@acenna.in" className="text-[#386CFE] hover:underline">
                     info@acenna.in
                   </a>
                 </li>
                 <li>
                   <strong>Phone:</strong>{' '}
-                  <a href="tel:02222657214" className="text-forest hover:underline">
+                  <a href="tel:02222657214" className="text-[#386CFE] hover:underline">
                     022-22657214
                   </a>{' '}
                   (9:00 AM – 7:00 PM, Mon – Sat)
@@ -43,7 +43,7 @@ export default function GrievanceRedressalPage() {
                     href="https://wa.me/919867891329"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-forest hover:underline"
+                    className="text-[#386CFE] hover:underline"
                   >
                     +91 9867891329
                   </a>

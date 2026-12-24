@@ -19,7 +19,7 @@ export default function AboutPage() {
           <Breadcrumb items={[{ label: 'About Us' }]} />
           
           <div className="max-w-4xl">
-            <p className="text-forest text-sm font-semibold uppercase tracking-wider mb-3">About us</p>
+            <p className="text-[#386CFE] text-sm font-semibold uppercase tracking-wider mb-3">About us</p>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
               Disciplined recovery operations for India's institutional lenders.
             </h1>
@@ -39,8 +39,8 @@ export default function AboutPage() {
               { icon: CheckCircle2, title: 'Complete Transparency', desc: 'Real-time reporting, documented field visits, recorded calls and complete audit trails ensure full visibility for our banking partners.' },
             ].map((item) => (
               <div key={item.title} className="bg-gray-50 rounded-2xl p-7 border border-gray-100">
-                <div className="w-11 h-11 rounded-xl bg-green-50 flex items-center justify-center mb-4">
-                  <item.icon className="w-5 h-5 text-forest" strokeWidth={1.5} />
+                <div className="w-11 h-11 rounded-xl bg-[#eff4ff] flex items-center justify-center mb-4">
+                  <item.icon className="w-5 h-5 text-[#386CFE]" strokeWidth={1.5} />
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
@@ -49,14 +49,14 @@ export default function AboutPage() {
           </div>
 
           {/* CTA */}
-          <div className="mt-16 bg-[#1a3a2a] rounded-3xl p-10 md:p-14 text-center">
+          <div className="mt-16 bg-gradient-to-br from-[#0b1f54] via-[#102B78] to-[#1748b8] rounded-3xl p-10 md:p-14 text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
               Partner with a disciplined recovery team.
             </h2>
             <p className="text-white/80 text-base max-w-xl mx-auto mb-6">
               Share your portfolio with us and we'll outline a structured, compliant recovery approach.
             </p>
-            <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-forest px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition-colors">
+            <Link to="/contact" className="inline-flex items-center gap-2 bg-[#386CFE] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#2558e8] transition-colors shadow-lg shadow-[#0b1f54]/25 border border-white/15">
               Talk to Us <ArrowRight className="w-5 h-5" />
             </Link>
           </div>

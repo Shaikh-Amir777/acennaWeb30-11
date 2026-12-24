@@ -102,7 +102,7 @@ export default function BlogPostPage() {
     return (
       <div className="section-container py-20 text-center">
         <h1 className="text-3xl font-bold text-gray-900 mb-4">Article Not Found</h1>
-        <Link to="/blog" className="text-forest font-medium">Return to Blog</Link>
+        <Link to="/blog" className="text-[#386CFE] font-medium">Return to Blog</Link>
       </div>
     );
   }
@@ -121,11 +121,11 @@ export default function BlogPostPage() {
           <Breadcrumb items={[{ label: 'Blog', path: '/blog' }, { label: post.title }]} />
 
           <div className="max-w-3xl mx-auto">
-            <Link to="/blog" className="inline-flex items-center gap-1.5 text-[#0e3222] text-sm font-medium mb-6 hover:gap-2.5 transition-all">
+            <Link to="/blog" className="inline-flex items-center gap-1.5 text-[#102B78] text-sm font-medium mb-6 hover:gap-2.5 transition-all">
               <ArrowLeft className="w-4 h-4" /> Back to Blog
             </Link>
 
-            <div className="inline-flex items-center bg-[#edf7f1] text-[#1a4731] text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider mb-4 ml-4">
+            <div className="inline-flex items-center bg-[#eff4ff] text-[#102B78] text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider mb-4 ml-4">
               {post.category}
             </div>
 
@@ -166,7 +166,7 @@ export default function BlogPostPage() {
                   <Link
                     key={serviceSlug}
                     to={`/services/${serviceSlug}`}
-                    className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#0e3222] hover:text-white transition-colors capitalize"
+                    className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#386CFE] hover:text-white transition-colors capitalize"
                   >
                     {serviceSlug.replace(/-/g, ' ')}
                   </Link>
@@ -175,10 +175,10 @@ export default function BlogPostPage() {
             </div>
 
             {/* CTA */}
-            <div className="mt-10 bg-[#0e2d1f] rounded-2xl p-8 text-center">
+            <div className="mt-10 bg-gradient-to-br from-[#0b1f54] via-[#102B78] to-[#1748b8] rounded-2xl p-8 text-center">
               <h3 className="text-xl font-bold text-white mb-3">Looking for an institutional loan recovery partner?</h3>
               <p className="text-white/80 text-sm mb-5">Acenna provides structured, compliant recovery operations for banks and NBFCs across India.</p>
-              <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-[#0e2d1f] px-6 py-3 rounded-xl font-semibold text-sm hover:bg-gray-100 transition-colors">
+              <Link to="/contact" className="inline-flex items-center gap-2 bg-[#386CFE] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#2558e8] transition-colors shadow-lg shadow-[#0b1f54]/25 border border-white/15">
                 Contact Us <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

@@ -37,7 +37,7 @@ const analyticsPages = {
     title: 'PAN India Field Presence with Best-in-Class Telecalling',
     metaTitle: 'Pan India Field Recovery & Telecalling | Acenna Technology Solutions',
     metaDesc: 'Pan-India field recovery presence and professional telecalling services for banks and NBFCs. Acenna delivers on-ground recovery operations across major Indian cities.',
-    icon: MapPin, iconColor: '#059669',
+    icon: MapPin, iconColor: '#04ACFE',
     h1: 'Pan-India field presence with structured telecalling operations.',
     intro: 'Acenna maintains field recovery presence and telecalling capabilities across India, ensuring that our institutional partners can service portfolios wherever borrowers are located. Our trained recovery teams operate with discipline, compliance and documented accountability.',
     features: ['Field recovery teams across major Indian cities', 'Structured telecalling with compliant practices', 'GPS-tracked and documented field visits', 'Real-time agent monitoring and performance tracking', 'Multi-language capability for regional coverage', 'Scalable operations based on portfolio requirements'],
@@ -85,7 +85,7 @@ export default function AnalyticsDrivenPage() {
     return (
       <div className="section-container py-20 text-center">
         <h1 className="text-3xl font-bold text-gray-900 mb-4">Page Not Found</h1>
-        <Link to="/" className="text-forest font-medium">Return to Home</Link>
+        <Link to="/" className="text-[#386CFE] font-medium">Return to Home</Link>
       </div>
     );
   }
@@ -115,7 +115,7 @@ export default function AnalyticsDrivenPage() {
           <div className="grid md:grid-cols-2 gap-4 mb-12 max-w-4xl">
             {page.features.map((f) => (
               <div key={f} className="flex items-start gap-3 bg-gray-50 rounded-xl p-4">
-                <CheckCircle2 className="w-5 h-5 text-forest shrink-0 mt-0.5" strokeWidth={1.5} />
+                <CheckCircle2 className="w-5 h-5 text-[#386CFE] shrink-0 mt-0.5" strokeWidth={1.5} />
                 <span className="text-gray-700 text-sm">{f}</span>
               </div>
             ))}
@@ -142,10 +142,10 @@ export default function AnalyticsDrivenPage() {
           )}
 
           {/* CTA */}
-          <div className="bg-[#1a3a2a] rounded-3xl p-10 md:p-14 text-center">
+          <div className="bg-gradient-to-br from-[#0b1f54] via-[#102B78] to-[#1748b8] rounded-3xl p-10 md:p-14 text-center">
             <h2 className="text-3xl font-bold text-white mb-4">Partner with Acenna for structured recovery.</h2>
             <p className="text-white/80 max-w-xl mx-auto mb-6">Share your portfolio requirements and we'll design a tailored recovery approach.</p>
-            <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-forest px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition-colors">
+            <Link to="/contact" className="inline-flex items-center gap-2 bg-[#386CFE] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#2558e8] transition-colors shadow-lg shadow-[#0b1f54]/25 border border-white/15">
               Talk to Us <ArrowRight className="w-5 h-5" />
             </Link>
           </div>

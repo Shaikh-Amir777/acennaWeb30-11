@@ -13,7 +13,7 @@ export default function TeamPage() {
         <div className="section-container">
           <Breadcrumb items={[{ label: 'Team' }]} />
           <div className="max-w-4xl mb-12">
-            <p className="text-forest text-sm font-semibold uppercase tracking-wider mb-3">Our team</p>
+            <p className="text-[#386CFE] text-sm font-semibold uppercase tracking-wider mb-3">Our team</p>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Experienced professionals driving recovery outcomes.</h1>
             <p className="text-gray-600 text-lg leading-relaxed">Our team brings together deep expertise in financial services, loan recovery operations, technology and data analytics. Every team member is committed to delivering disciplined, compliant and measurable recovery outcomes for our institutional partners.</p>
           </div>
@@ -28,8 +28,8 @@ export default function TeamPage() {
               { dept: 'Client Services', desc: 'Dedicated relationship managers ensuring seamless coordination with banking partners.' },
             ].map((item) => (
               <div key={item.dept} className="bg-gray-50 rounded-2xl p-7 border border-gray-100">
-                <div className="w-11 h-11 rounded-xl bg-green-50 flex items-center justify-center mb-4">
-                  <Users className="w-5 h-5 text-forest" strokeWidth={1.5} />
+                <div className="w-11 h-11 rounded-xl bg-[#eff4ff] flex items-center justify-center mb-4">
+                  <Users className="w-5 h-5 text-[#386CFE]" strokeWidth={1.5} />
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.dept}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
@@ -37,10 +37,10 @@ export default function TeamPage() {
             ))}
           </div>
 
-          <div className="bg-[#1a3a2a] rounded-3xl p-10 md:p-14 text-center">
+          <div className="bg-gradient-to-br from-[#0b1f54] via-[#102B78] to-[#1748b8] rounded-3xl p-10 md:p-14 text-center">
             <h2 className="text-3xl font-bold text-white mb-4">Join our recovery operations team.</h2>
             <p className="text-white/80 max-w-xl mx-auto mb-6">We're always looking for disciplined professionals passionate about financial services and recovery operations.</p>
-            <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-forest px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition-colors">
+            <Link to="/contact" className="inline-flex items-center gap-2 bg-[#386CFE] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#2558e8] transition-colors shadow-lg shadow-[#0b1f54]/25 border border-white/15">
               Get in Touch <ArrowRight className="w-5 h-5" />
             </Link>
           </div>

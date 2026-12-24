@@ -37,11 +37,11 @@ export default function DataPolicyPage() {
               <h2 className="text-xl font-semibold text-gray-900 mt-8 mb-3">4. Compliance &amp; Contact</h2>
               <p>
                 For questions regarding data governance, security standards or institutional compliance, please contact us at{' '}
-                <a href="mailto:info@acenna.in" className="text-forest hover:underline">
+                <a href="mailto:info@acenna.in" className="text-[#386CFE] hover:underline">
                   info@acenna.in
                 </a>{' '}
                 or call{' '}
-                <a href="tel:02222657214" className="text-forest hover:underline">
+                <a href="tel:02222657214" className="text-[#386CFE] hover:underline">
                   022-22657214
                 </a>
                 .

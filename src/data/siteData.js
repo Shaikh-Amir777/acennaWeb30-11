@@ -17,7 +17,7 @@ export const NAV_ITEMS = [
     children: [
       { label: 'Data is core to overall collection', path: '/analytics-driven-collection/data-driven-collection', icon: 'Database', color: '#4F46E5' },
       { label: 'Digital Legal Services', path: '/analytics-driven-collection/digital-legal-services', icon: 'Layers', color: '#7C3AED' },
-      { label: 'PAN India field presence with best-in-class tele calling', path: '/analytics-driven-collection/pan-india-field-presence', icon: 'MapPin', color: '#10B981' },
+      { label: 'PAN India field presence with best-in-class tele calling', path: '/analytics-driven-collection/pan-india-field-presence', icon: 'MapPin', color: '#04ACFE' },
       { label: 'Campaign Management', path: '/analytics-driven-collection/campaign-management', icon: 'Triangle', color: '#1760F5' },
       { label: 'Enhancing customer contactability through Skip Trace', path: '/analytics-driven-collection/skip-trace', icon: 'Users', color: '#4F46E5' },
     ],
@@ -36,32 +36,38 @@ export const SERVICES = [
   {
     title: 'Field Recovery',
     slug: 'field-recovery',
-    description: 'Disciplined, on-ground borrower engagement by trained recovery specialists — verified visits, respectful conduct, documented outcomes.',
+    description: 'Structured on-ground borrower engagement through trained field representatives, verified visits, respectful communication and documented outcomes.',
     icon: 'MapPin',
   },
   {
     title: 'Telecalling',
     slug: 'telecalling',
-    description: 'Structured calling cadence that reaches borrowers early, arranges payments and keeps every conversation compliant and documented.',
+    description: 'Structured calling and follow-up to engage borrowers, communicate payment requirements, understand concerns and encourage timely resolution.',
     icon: 'Phone',
   },
   {
     title: 'Skip Tracing',
     slug: 'skip-tracing',
-    description: 'Locating untraceable borrowers through lawful digital intelligence, reference checks and field-level address verification.',
+    description: 'Supporting account tracing and contact verification through permitted information sources and appropriate verification processes.',
     icon: 'Search',
   },
   {
     title: 'Negotiation & Settlement',
     slug: 'negotiation-settlement',
-    description: 'Senior negotiators structuring settlements and time-bound resolutions within your approved mandate — closed quickly, documented fully.',
+    description: `Facilitating repayment discussions and settlement proposals within the client's approved policies, authority and applicable guidelines.`,
     icon: 'Handshake',
   },
   {
     title: 'Full-Cycle Collection Management',
     slug: 'collection-management',
-    description: 'One accountable partner across the entire delinquency lifecycle — from the first missed EMI to written-off recovery.',
+    description: 'Coordinating collection activities across assigned stages of delinquency, from early-stage follow-up to overdue and written-off account recovery.',
     icon: 'BarChart3',
+  },
+  {
+    title: 'Omnichannel Engagement',
+    slug: 'omnichannel-engagement',
+    description: 'Coordinated borrower communication through SMS, Voice, IVR and WhatsApp, using approved communication channels and client-authorised strategies.',
+    icon: 'MessageSquare',
   },
 ];
 
@@ -80,6 +86,7 @@ export const SERVICE_PAGES = [
   { slug: 'digital-legal-services', title: 'Digital Legal Services', metaTitle: 'Digital Legal Services for Debt Recovery | Acenna Technology Solutions', metaDesc: 'Digital legal services for loan recovery and debt collection. Technology-enabled legal processes for banks and NBFCs across India.' },
   { slug: 'campaign-management', title: 'Campaign Management Services', metaTitle: 'Collection Campaign Management | Acenna Technology Solutions', metaDesc: 'Strategic collection campaign management services for banks and NBFCs. Data-driven campaign design, execution and monitoring for loan recovery.' },
   { slug: 'collection-management', title: 'Full-Cycle Collection Management', metaTitle: 'Collection Management Services | Acenna Technology Solutions', metaDesc: 'End-to-end collection management services from early delinquency to written-off recovery. One accountable partner for the entire collection lifecycle.' },
+  { slug: 'omnichannel-engagement', title: 'Omnichannel Engagement Services', metaTitle: 'Omnichannel Engagement Services | Acenna Technology Solutions', metaDesc: 'Coordinated borrower communication through SMS, Voice, IVR and WhatsApp using approved communication channels and client-authorised strategies.' },
 ];
 
 export const LOCATIONS = [
