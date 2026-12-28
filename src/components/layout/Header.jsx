@@ -2,6 +2,7 @@ import { useState, useCallback, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronDown, ArrowRight, Menu, X, Landmark, Phone, Calendar, Database, Layers, MapPin, Triangle, Target, Users } from 'lucide-react';
 import { NAV_ITEMS } from '../../data/siteData';
+import { FestivalLogoOverlay, FestivalHeaderStrip } from './FestivalTheme';
 
 const iconMap = { Landmark, Phone, Calendar, Database, Layers, MapPin, Triangle, Target, Users };
 
@@ -12,11 +13,14 @@ function AcennaLogo() {
   className="flex items-center gap-2.5 shrink-0"
   aria-label="Acenna Technology Solutions - Home"
 >
-  <img
-    src="/logo/finalLogo.png"
-    alt="Acenna Technology Solutions Logo"
-    className="h-8 w-auto object-contain"
-  />
+  <span className="relative inline-flex items-center">
+    <img
+      src="/logo/finalLogo.png"
+      alt="Acenna Technology Solutions Logo"
+      className="h-8 w-auto object-contain"
+    />
+    <FestivalLogoOverlay />
+  </span>
 </Link>
   );
 }
@@ -167,6 +171,7 @@ export default function Header() {
 
   return (
     <header ref={headerRef} className="bg-[#102B78] sticky top-0 z-50 shadow-md">
+      <div className="relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-[72px] gap-2">
           {/* Left: Brand Logo */}
@@ -245,6 +250,8 @@ export default function Header() {
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
+      </div>
+      <FestivalHeaderStrip />
       </div>
 
       {/* Mobile Navigation Drawer */}

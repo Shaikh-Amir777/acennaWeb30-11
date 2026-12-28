@@ -389,25 +389,68 @@ const serviceContent = {
   telecalling: {
     icon: "Phone",
     image:
-      "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80",
+      "/images/services-image/telecalling.jpg",
     imageAlt: "Structured telecalling and borrower communication operations",
     h1: "Structured telecalling operations for loan recovery.",
     intro:
-      "Telecalling reaches borrowers early, arranges timely payments and keeps every conversation compliant and documented. Acenna's calling teams follow disciplined cadences tailored by portfolio stage.",
+      "Acenna provides structured telecalling support for collection and recovery operations. Our calling teams engage borrowers through planned follow-ups, payment reminders and professional conversations, with a focus on customer communication, process adherence and documented outcomes",
     sections: [
       {
         title: "Professional Telecalling Operations",
+        content: `Our telecalling teams follow structured calling plans based on portfolio requirements, account status and client-defined instructions. Borrower interactions focus on payment follow-ups, understanding customer concerns, recording responses and identifying appropriate next steps.
+
+Calling activities are supported by defined communication standards, operational supervision and escalation procedures to maintain consistency and service quality.`,
+      },
+      {
+        title: "How Telecalling Works",
+        steps: [
+          {
+            title: "Account Allocation & Calling Strategy",
+            description:
+              "Allocated accounts are organised according to client instructions, portfolio requirements and applicable follow-up priorities.",
+          },
+          {
+            title: "Borrower Communication",
+            description:
+              "Calling executives contact borrowers using approved communication practices to discuss outstanding dues, payment timelines and customer concerns.",
+          },
+          {
+            title: "Disposition & Documentation",
+            description:
+              "Call outcomes, borrower responses, payment commitments and follow-up requirements are recorded in the applicable system.",
+          },
+          {
+            title: "Follow-up & Closure",
+            description:
+              "Further calling activities, callbacks and relevant closures are managed according to client-defined processes.",
+          },
+        ],
+      },
+      {
+        title: "Quality Assurance & Performance Monitoring",
         content:
-          "Our callers follow structured, multilingual scripts and calling windows aligned with regulatory guidelines. Every call is recorded, quality-audited and integrated with field escalation workflows.",
+          "We focus on maintaining consistent communication standards through call quality reviews, operational monitoring and continuous process improvement.",
+        bullets: [
+          "Call quality checks and feedback.",
+          "Review of communication and process adherence.",
+          "Identification and escalation of customer concerns.",
+          "Root cause analysis of identified quality gaps.",
+          "Refresher training and guidance for calling executives.",
+        ],
       },
     ],
+    compliance: {
+      title: "Governance, Security & Lawful Conduct",
+      content:
+        "Telecalling activities are carried out in accordance with applicable regulatory requirements, client-approved communication practices and established operating procedures. Emphasis is placed on appropriate borrower contact, professional conduct, data confidentiality, call documentation and timely escalation of customer concerns.",
+    },
     features: [
-      "Structured calling cadences",
-      "Recorded and documented calls",
-      "Trained telecalling teams",
-      "Compliant communication",
-      "Multi-language capability",
-      "Real-time performance monitoring",
+      "Planned Calling & Follow-up",
+      "Call Documentation & Records",
+      "Trained Calling Executives",
+      "Professional & Compliant Communication",
+      "Multilingual Borrower Engagement",
+      "Calling Performance Monitoring",
     ],
     faqs: [
       {
@@ -420,25 +463,58 @@ const serviceContent = {
   "skip-tracing": {
     icon: "Search",
     image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+      "/images/services-image/Skip-Tracing.jpg",
     imageAlt: "Data intelligence and analytics supporting lawful skip tracing",
-    h1: "Professional skip tracing services for enhanced contactability.",
+    h1: "Account tracing and contact verification to support recovery operations.",
     intro:
-      "Acenna's skip tracing services locate untraceable borrowers through lawful digital intelligence, reference checks and field-level address verification — restoring contactability across stressed books.",
+      "Acenna supports collection and recovery operations through structured account tracing, reference verification and contact detail validation, helping improve borrower reachability through permitted information sources and appropriate verification processes.",
+    featuresTitle: "Key Capabilities",
     sections: [
       {
         title: "Skip Tracing Methodology",
-        content:
-          "By cross-referencing lawful data signals, conducting reference verification and deploying field checks, we update unreachable borrower contact records before routing accounts back into active collection.",
+        content: `Acenna follows a structured approach to support the verification of borrower contact information and address details.
+
+The process may include reviewing available account information, cross-referencing permitted reference details, conducting appropriate verification checks and coordinating field-level validation where authorised.
+Relevant findings are documented and shared through the applicable client reporting process to support further collection follow-ups.`,
+      },
+      {
+        title: "How Skip Tracing Works",
+        steps: [
+          {
+            title: "Account Review",
+            description:
+              "Review available account records and existing borrower contact information to identify gaps or inconsistencies.",
+          },
+          {
+            title: "Reference Verification",
+            description:
+              "Cross-check available reference information through permitted sources and approved verification procedures.",
+          },
+          {
+            title: "Address & Contact Validation",
+            description:
+              "Conduct appropriate contact or field-level verification checks where authorised and operationally feasible.",
+          },
+          {
+            title: "Documentation & Reporting",
+            description:
+              "Record verification findings and share relevant updates with the client for further action.",
+          },
+        ],
       },
     ],
+    compliance: {
+      title: "Governance, Security & Lawful Conduct",
+      content:
+        "Account tracing and verification activities are undertaken using permitted information sources and in accordance with applicable regulatory requirements, client instructions and established procedures. Emphasis is placed on appropriate access to information, data confidentiality, responsible handling of borrower details and documented verification outcomes.",
+    },
     features: [
-      "Lawful digital intelligence",
-      "Reference-based verification",
-      "Field-level address checks",
-      "Multi-source data analysis",
-      "Updated contact information",
-      "Privacy-compliant practices",
+      "Permitted Information Sources",
+      "Reference & Contact Verification",
+      "Field-level Address Verification",
+      "Contact Detail Validation",
+      "Cross-Referencing Available Information",
+      "Data Confidentiality & Privacy Practices",
     ],
     faqs: [
       {
@@ -451,30 +527,61 @@ const serviceContent = {
   "negotiation-settlement": {
     icon: "Handshake",
     image:
-      "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80",
+      "/images/services-image/Negotiation-Settlement.jpg",
     imageAlt: "Senior negotiators structuring institutional loan settlements",
-    h1: "Senior negotiators structuring compliant settlements within your mandate.",
+    h1: "Structured settlement facilitation within lender-approved guidelines.",
     intro:
-      "Acenna's negotiation and settlement specialists structure time-bound, transparent resolutions for overdue and written-off accounts strictly within the lender's approved settlement matrix.",
+      "Acenna supports banks and NBFCs in facilitating repayment and settlement discussions for overdue and written-off accounts. Our approach focuses on understanding borrower repayment capacity, coordinating settlement proposals and following lender-defined approval procedures.",
     sections: [
       {
         title: "Mandate-Driven Settlement Structuring",
-        content:
-          "For deeply delinquent or written-off accounts, rigid collection scripts rarely succeed. Our senior negotiators evaluate borrower repayment capacity, present approved One-Time Settlement (OTS) or structured installment options, and document every commitment.",
+        content: `Settlement discussions require an understanding of borrower circumstances, repayment capacity and the lending institution's approved settlement framework.
+
+Acenna supports structured repayment and One-Time Settlement (OTS) discussions in accordance with client-defined policies and approval requirements. Settlement proposals are coordinated with the lender for review and approval wherever required.`,
       },
       {
-        title: "End-to-End Settlement Closure",
+        title: "Settlement Coordination & Closure Support",
         content:
-          "From proposal generation and lender approval tracking to payment verification and closure documentation, every settlement is executed with complete auditability.",
+          "Acenna coordinates settlement-related follow-ups, payment status updates and required documentation in accordance with lender instructions. The process includes tracking relevant approvals, monitoring agreed payment commitments and supporting closure-related coordination as per the client's procedures.",
+      },
+      {
+        title: "How Settlement Coordination Works",
+        steps: [
+          {
+            title: "Borrower Engagement",
+            description:
+              "Understand the borrower's repayment circumstances, concerns and willingness to resolve outstanding dues.",
+          },
+          {
+            title: "Repayment & Settlement Discussion",
+            description:
+              "Discuss available repayment options and settlement possibilities within the lender's prescribed framework.",
+          },
+          {
+            title: "Proposal & Approval Coordination",
+            description:
+              "Submit relevant proposals and coordinate with the lending institution for review and approval wherever required.",
+          },
+          {
+            title: "Payment Follow-up & Documentation",
+            description:
+              "Monitor agreed payment commitments, coordinate payment status updates and support documentation and closure processes as instructed by the lender.",
+          },
+        ],
       },
     ],
+    compliance: {
+      title: "Governance, Security & Lawful Conduct",
+      content:
+        "Settlement discussions and related activities are conducted in accordance with applicable regulatory requirements, lender-approved policies and authorised settlement terms. Emphasis is placed on transparent borrower communication, appropriate approval procedures, accurate documentation, data confidentiality and timely escalation of customer concerns.",
+    },
     features: [
-      "Senior settlement negotiators",
-      "Strict adherence to lender mandates",
-      "Structured OTS & payment plans",
-      "Capacity-based resolution framing",
-      "Full closure documentation",
-      "Reduced resolution timelines",
+      "Trained Settlement Executives",
+      "Lender-Defined Settlement Guidelines",
+      "One-Time Settlement (OTS) & Structured Repayment Proposals",
+      "Repayment Capacity Assessment",
+      "Settlement Documentation & Follow-up",
+      "Structured Settlement Coordination",
     ],
     faqs: [
       {
@@ -552,23 +659,54 @@ const serviceContent = {
     image:
       "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80",
     imageAlt: "Full-cycle loan collection management operations",
-    h1: "End-to-end collection management from first missed EMI to written-off recovery.",
+    h1: "Structured collection management across the delinquency lifecycle.",
     intro:
-      "Acenna provides full-cycle collection management — one accountable partner across the entire delinquency lifecycle for India's banks and NBFCs.",
+      "Acenna supports banks and NBFCs with coordinated collection and recovery operations across assigned stages of delinquency — from early-stage payment follow-ups to overdue account management and written-off portfolio recovery.",
     sections: [
       {
         title: "Full Lifecycle Coverage",
-        content:
-          "From early-bucket reminders that prevent roll-forward to late-stage field engagement, skip tracing and written-off settlement negotiation, Acenna integrates every collection stage under one accountable mandate.",
+        content: `Collection requirements evolve as accounts move through different stages of delinquency. Acenna supports lending institutions through coordinated collection activities based on portfolio characteristics, account status and client-defined strategies.
+
+Our operational support may include early-stage payment follow-ups, mid-stage telecalling, field recovery, account tracing and written-off portfolio recovery, depending on the assigned mandate.`,
+      },
+      {
+        title: "Collection Lifecycle Support",
+        steps: [
+          {
+            title: "Early-stage Delinquency",
+            description:
+              "Payment reminders, borrower communication and initial follow-ups.",
+          },
+          {
+            title: "Mid-stage Delinquency",
+            description:
+              "Structured tele-calling, payment commitment follow-ups and customer concern handling.",
+          },
+          {
+            title: "Late-stage Delinquency",
+            description:
+              "Field engagement, further account follow-ups and escalation coordination.",
+          },
+          {
+            title: "Written-off Portfolio Recovery",
+            description:
+              "Account tracing, repayment discussions and settlement coordination within lender-approved guidelines.",
+          },
+        ],
       },
     ],
+    compliance: {
+      title: "Governance, Security & Lawful Conduct",
+      content:
+        "Collection and recovery activities are carried out in accordance with applicable regulatory requirements, client-defined instructions and established operating procedures. Emphasis is placed on professional borrower engagement, data confidentiality, documented operational activities, quality monitoring and timely escalation of customer concerns.",
+    },
     features: [
-      "End-to-end lifecycle management",
-      "Early delinquency intervention",
-      "Mid-stage recovery operations",
-      "Written-off account recovery",
-      "Integrated reporting",
-      "Single point of accountability",
+      "Collection Lifecycle Management",
+      "Early-stage Collection Follow-ups",
+      "Mid-stage Delinquency Management",
+      "Written-off Portfolio Recovery",
+      "Operational Reporting & MIS",
+      "Coordinated Operational Management",
     ],
     faqs: [
       {
@@ -581,25 +719,94 @@ const serviceContent = {
   "omnichannel-engagement": {
     icon: "MessageSquare",
     image:
-      "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80",
-    imageAlt: "Coordinated omnichannel borrower engagement across SMS, Voice, IVR and WhatsApp",
-    h1: "Coordinated omnichannel engagement for borrower communication.",
+      "/images/services-image/OMNICHANNEL-ENGAGEMENT.jpg",
+    imageAlt:
+      "Coordinated omnichannel borrower engagement across SMS, Voice, IVR and WhatsApp",
+    h1: "Connected communication. Consistent borrower engagement.",
     intro:
-      "Coordinated borrower communication through SMS, Voice, IVR and WhatsApp, using approved communication channels and client-authorised strategies.",
+      "Acenna coordinates borrower communication across SMS, Voice, IVR and WhatsApp, helping banks, NBFCs and FinTech companies manage structured customer engagement through client-approved communication strategies, templates and processes.",
     sections: [
       {
-        title: "Structured Multi-Channel Outreach",
+        title: "Structured Omnichannel Engagement",
+        content: `Effective borrower communication requires more than using multiple channels. It requires a coordinated approach that considers communication objectives, portfolio requirements, customer preferences and client-defined processes.
+
+Acenna supports coordinated engagement through SMS, Voice, IVR and WhatsApp, ensuring that communication activities follow approved templates, authorised contact practices and defined operational requirements.`,
+      },
+      {
+        title: "How Omnichannel Engagement Works",
+        steps: [
+          {
+            title: "Portfolio & Communication Planning",
+            description:
+              "Understand the assigned portfolio, communication objectives, client instructions and approved engagement requirements.",
+          },
+          {
+            title: "Channel & Template Configuration",
+            description:
+              "Coordinate SMS, Voice, IVR and WhatsApp communication using client-approved templates, content and applicable platform requirements.",
+          },
+          {
+            title: "Communication Execution",
+            description:
+              "Execute authorised communication activities according to approved schedules, contact rules and campaign instructions.",
+          },
+          {
+            title: "Monitoring & Reporting",
+            description:
+              "Review available delivery information, responses and communication outcomes, and share operational reports with the client.",
+          },
+        ],
+      },
+      {
+        title: "Quality Assurance & Communication Governance",
         content:
-          "Acenna orchestrates reminders, follow-ups and engagement touchpoints across approved SMS, Voice, IVR and WhatsApp channels aligned with client-authorised workflows and compliance guidelines.",
+          "Acenna places emphasis on maintaining consistency and accuracy across borrower communication activities. Communication processes are managed in line with client-approved templates, operational instructions and applicable requirements.",
+        bullets: [
+          "Review and adherence to approved communication templates.",
+          "Coordination of client approvals before communication execution.",
+          "Monitoring of communication activities and available delivery reports.",
+          "Review of communication-related complaints and escalations.",
+          "Coordination of corrective actions and process improvements.",
+          "Operational checks to support accurate and appropriate communication.",
+        ],
       },
     ],
+    compliance: {
+      title: "Governance, Data Security & Responsible Communication",
+      content:
+        "Omnichannel communication activities are coordinated in accordance with applicable regulatory requirements, client-approved instructions and established operating procedures. Emphasis is placed on appropriate communication practices, template approvals, data confidentiality, access controls and timely escalation of customer concerns.",
+    },
     features: [
-      "SMS reminders and follow-ups",
-      "Voice and IVR outreach",
-      "Approved WhatsApp engagement",
-      "Client-authorised communication strategies",
-      "Coordinated channel sequencing",
-      "Documented interaction tracking",
+      {
+        title: "SMS Communication",
+        description:
+          "Structured SMS communication using client-approved templates for payment reminders, notifications and follow-ups.",
+      },
+      {
+        title: "Voice Communication",
+        description:
+          "Voice-based communication to support borrower notifications and collection-related engagement.",
+      },
+      {
+        title: "IVR Engagement",
+        description:
+          "Interactive Voice Response communication to deliver relevant information and enable structured customer responses.",
+      },
+      {
+        title: "WhatsApp Communication",
+        description:
+          "Borrower engagement through approved WhatsApp Business communication templates and authorised workflows.",
+      },
+      {
+        title: "Coordinated Communication",
+        description:
+          "Planning communication activities based on client instructions, account status and approved engagement schedules.",
+      },
+      {
+        title: "Campaign Monitoring & Reporting",
+        description:
+          "Monitoring communication activities, reviewing available delivery and response information, and preparing operational reports.",
+      },
     ],
     faqs: [
       {
@@ -693,21 +900,43 @@ export default function ServiceLandingPage() {
           {/* Service Benefits */}
           <div className="max-w-4xl mb-14">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">
-              Key Capabilities &amp; Benefits
+              {content.featuresTitle || "Key Capabilities & Benefits"}
             </h2>
             <div className="grid md:grid-cols-2 gap-4">
-              {content.features.map((f) => (
-                <div
-                  key={f}
-                  className="flex items-start gap-3 bg-gray-50 rounded-xl p-4 border border-gray-100"
-                >
-                  <CheckCircle2
-                    className="w-5 h-5 text-[#102B78] shrink-0 mt-0.5"
-                    strokeWidth={1.75}
-                  />
-                  <span className="text-gray-700 text-sm font-medium">{f}</span>
-                </div>
-              ))}
+              {content.features.map((f) =>
+                typeof f === "string" ? (
+                  <div
+                    key={f}
+                    className="flex items-start gap-3 bg-gray-50 rounded-xl p-4 border border-gray-100"
+                  >
+                    <CheckCircle2
+                      className="w-5 h-5 text-[#102B78] shrink-0 mt-0.5"
+                      strokeWidth={1.75}
+                    />
+                    <span className="text-gray-700 text-sm font-medium">
+                      {f}
+                    </span>
+                  </div>
+                ) : (
+                  <div
+                    key={f.title}
+                    className="flex items-start gap-3 bg-gray-50 rounded-xl p-5 border border-gray-100"
+                  >
+                    <CheckCircle2
+                      className="w-5 h-5 text-[#102B78] shrink-0 mt-0.5"
+                      strokeWidth={1.75}
+                    />
+                    <div>
+                      <h3 className="text-sm font-semibold text-gray-900 mb-1">
+                        {f.title}
+                      </h3>
+                      <p className="text-gray-600 text-sm leading-relaxed">
+                        {f.description}
+                      </p>
+                    </div>
+                  </div>
+                ),
+              )}
             </div>
           </div>
 
@@ -719,9 +948,25 @@ export default function ServiceLandingPage() {
                   {section.title}
                 </h2>
                 {section.content && (
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className="text-gray-600 leading-relaxed whitespace-pre-line">
                     {section.content}
                   </p>
+                )}
+                {section.bullets && (
+                  <ul className="space-y-2.5 mt-4">
+                    {section.bullets.map((bullet) => (
+                      <li
+                        key={bullet}
+                        className="flex items-start gap-3 text-gray-700 text-sm leading-relaxed"
+                      >
+                        <CheckCircle2
+                          className="w-5 h-5 text-[#102B78] shrink-0 mt-0.5"
+                          strokeWidth={1.75}
+                        />
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
                 )}
                 {section.steps && (
                   <ol className="grid md:grid-cols-2 gap-4 mt-2">
@@ -754,12 +999,12 @@ export default function ServiceLandingPage() {
             <ShieldCheck className="w-6 h-6 text-[#102B78] shrink-0 mt-0.5" />
             <div>
               <h3 className="font-semibold text-gray-900 mb-1">
-                Governance, Security &amp; Lawful Conduct
+                {content.compliance?.title ||
+                  "Governance, Security & Lawful Conduct"}
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                All Acenna recovery operations adhere to lawful borrower contact
-                hours, documented audit trails, encrypted portfolio data
-                handling, and lender-defined compliance mandates.
+                {content.compliance?.content ||
+                  "All Acenna recovery operations adhere to lawful borrower contact hours, documented audit trails, encrypted portfolio data handling, and lender-defined compliance mandates."}
               </p>
             </div>
           </div>
@@ -812,7 +1057,7 @@ export default function ServiceLandingPage() {
               <h2 className="text-xl font-bold text-gray-900">
                 Major Service Locations
               </h2>
-             
+
               {/* <div className=" width-100 flex flex-wrap gap-2">
                 {LOCATIONS.slice(0, 11).map((loc) => (
                   <Link key={loc.slug} to={`/locations/loan-recovery-agency-${loc.slug}`} className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#386CFE] hover:text-white transition-colors">
@@ -823,39 +1068,39 @@ export default function ServiceLandingPage() {
             </div>
           </div>
 
-           <div className="w-full overflow-hidden py-3 mb-5">
-                <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
-                  {/* First Group */}
-                  <div className="flex shrink-0 items-center gap-3 px-6">
-                    {LOCATIONS.slice(0, 11).map((loc) => (
-                      <Link
-                        key={loc.slug}
-                        to={`/locations/loan-recovery-agency-${loc.slug}`}
-                        className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
-                      >
-                        {loc.city}
-                      </Link>
-                    ))}
-                  </div>
-
-                  {/* Duplicate Group */}
-                  <div
-                    className="flex shrink-0 items-center gap-3 px-6"
-                    aria-hidden="true"
+          <div className="w-full overflow-hidden py-3 mb-5">
+            <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
+              {/* First Group */}
+              <div className="flex shrink-0 items-center gap-3 px-6">
+                {LOCATIONS.slice(0, 11).map((loc) => (
+                  <Link
+                    key={loc.slug}
+                    to={`/locations/loan-recovery-agency-${loc.slug}`}
+                    className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
                   >
-                    {LOCATIONS.slice(0, 11).map((loc) => (
-                      <Link
-                        key={`duplicate-${loc.slug}`}
-                        to={`/locations/loan-recovery-agency-${loc.slug}`}
-                        tabIndex={-1}
-                        className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
-                      >
-                        {loc.city}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
+                    {loc.city}
+                  </Link>
+                ))}
               </div>
+
+              {/* Duplicate Group */}
+              <div
+                className="flex shrink-0 items-center gap-3 px-6"
+                aria-hidden="true"
+              >
+                {LOCATIONS.slice(0, 11).map((loc) => (
+                  <Link
+                    key={`duplicate-${loc.slug}`}
+                    to={`/locations/loan-recovery-agency-${loc.slug}`}
+                    tabIndex={-1}
+                    className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
+                  >
+                    {loc.city}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
 
           {/* CTA */}
           <div className="bg-gradient-to-br from-[#0b1f54] via-[#102B78] to-[#1748b8] rounded-3xl p-10 md:p-14 text-center">
