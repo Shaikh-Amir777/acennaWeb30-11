@@ -2,7 +2,6 @@ import { Link, useParams } from 'react-router-dom';
 import { ArrowRight, Calendar, ArrowLeft, Clock, User } from 'lucide-react';
 import SEOHead from '../../components/seo/SEOHead';
 import { BreadcrumbSchema, ArticleSchema } from '../../components/seo/StructuredData';
-import Breadcrumb from '../../components/ui/Breadcrumb';
 import { BLOG_POSTS } from '../../data/siteData';
 
 const blogContent = {
@@ -118,8 +117,6 @@ export default function BlogPostPage() {
 
       <article className="bg-white py-16 lg:py-20">
         <div className="section-container">
-          <Breadcrumb items={[{ label: 'Blog', path: '/blog' }, { label: post.title }]} />
-
           <div className="max-w-3xl mx-auto">
             <Link to="/blog" className="inline-flex items-center gap-1.5 text-[#102B78] text-sm font-medium mb-6 hover:gap-2.5 transition-all">
               <ArrowLeft className="w-4 h-4" /> Back to Blog

@@ -23,8 +23,7 @@ import {
   ServiceSchema,
   FAQSchema,
 } from "../../components/seo/StructuredData";
-import Breadcrumb from "../../components/ui/Breadcrumb";
-import { SERVICE_PAGES, LOCATIONS } from "../../data/siteData";
+import { SERVICE_PAGES } from "../../data/siteData";
 
 const iconMap = {
   MapPin,
@@ -861,13 +860,6 @@ export default function ServiceLandingPage() {
 
       <section className="bg-white py-16 lg:py-20">
         <div className="section-container">
-          <Breadcrumb
-            items={[
-              { label: "Services", path: "/services/loan-recovery" },
-              { label: meta.title },
-            ]}
-          />
-
           <div className="grid lg:grid-cols-12 gap-10 items-center mb-14">
             <div className="lg:col-span-7">
               <div className="w-14 h-14 rounded-2xl bg-[#eff4ff] flex items-center justify-center mb-6">
@@ -1034,7 +1026,7 @@ export default function ServiceLandingPage() {
           )}
 
           {/* Internal Links */}
-          <div className="max-w-4xl mb-3 space-y-6">
+          <div className="max-w-4xl mb-10">
             <div>
               <h2 className="text-xl font-bold text-gray-900 mb-4">
                 Related Services
@@ -1051,53 +1043,6 @@ export default function ServiceLandingPage() {
                       {s.title}
                     </Link>
                   ))}
-              </div>
-            </div>
-            <div>
-              <h2 className="text-xl font-bold text-gray-900">
-                Major Service Locations
-              </h2>
-
-              {/* <div className=" width-100 flex flex-wrap gap-2">
-                {LOCATIONS.slice(0, 11).map((loc) => (
-                  <Link key={loc.slug} to={`/locations/loan-recovery-agency-${loc.slug}`} className="text-sm bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-[#386CFE] hover:text-white transition-colors">
-                    {loc.city}
-                  </Link>
-                ))}
-              </div> */}
-            </div>
-          </div>
-
-          <div className="w-full overflow-hidden py-3 mb-5">
-            <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
-              {/* First Group */}
-              <div className="flex shrink-0 items-center gap-3 px-6">
-                {LOCATIONS.slice(0, 11).map((loc) => (
-                  <Link
-                    key={loc.slug}
-                    to={`/locations/loan-recovery-agency-${loc.slug}`}
-                    className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
-                  >
-                    {loc.city}
-                  </Link>
-                ))}
-              </div>
-
-              {/* Duplicate Group */}
-              <div
-                className="flex shrink-0 items-center gap-3 px-6"
-                aria-hidden="true"
-              >
-                {LOCATIONS.slice(0, 11).map((loc) => (
-                  <Link
-                    key={`duplicate-${loc.slug}`}
-                    to={`/locations/loan-recovery-agency-${loc.slug}`}
-                    tabIndex={-1}
-                    className="shrink-0 whitespace-nowrap rounded-full bg-gray-100 px-5 py-3 text-sm text-gray-700 transition-colors hover:bg-[#386CFE] hover:text-white"
-                  >
-                    {loc.city}
-                  </Link>
-                ))}
               </div>
             </div>
           </div>

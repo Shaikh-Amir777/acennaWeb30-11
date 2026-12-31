@@ -2,7 +2,6 @@ import { Link, useParams } from 'react-router-dom';
 import { ArrowRight, MapPin, CheckCircle2, Phone, Building2, ShieldCheck } from 'lucide-react';
 import SEOHead from '../../components/seo/SEOHead';
 import { BreadcrumbSchema, ServiceSchema, FAQSchema } from '../../components/seo/StructuredData';
-import Breadcrumb from '../../components/ui/Breadcrumb';
 import { LOCATIONS, SERVICES } from '../../data/siteData';
 
 export default function LocationPage({ citySlug }) {
@@ -42,8 +41,6 @@ export default function LocationPage({ citySlug }) {
 
       <section className="bg-white py-16 lg:py-20">
         <div className="section-container">
-          <Breadcrumb items={[{ label: 'Locations' }, { label: title }]} />
-
           <div className="grid lg:grid-cols-12 gap-10 items-center mb-14">
             <div className="lg:col-span-7">
               <div className="inline-flex items-center gap-2 bg-[#eff4ff] text-[#102B78] text-xs font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-5">

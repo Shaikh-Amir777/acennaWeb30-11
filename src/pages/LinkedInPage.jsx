@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import SEOHead from '../components/seo/SEOHead';
-import Breadcrumb from '../components/ui/Breadcrumb';
 
 export default function LinkedInPage() {
   return (
@@ -13,7 +12,6 @@ export default function LinkedInPage() {
       />
       <section className="bg-white py-16 lg:py-20">
         <div className="section-container">
-          <Breadcrumb items={[{ label: 'LinkedIn' }]} />
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-[#eef3f8] text-[#0A66C2] text-xs font-semibold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-4">
               Company Profile

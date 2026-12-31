@@ -1,10 +1,10 @@
 import { useState, useCallback, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ChevronDown, ArrowRight, Menu, X, Landmark, Phone, Calendar, Database, Layers, MapPin, Triangle, Target, Users } from 'lucide-react';
+import { ChevronDown, ArrowRight, Menu, X, Landmark, Phone, Calendar, Database, Layers, MapPin, MessageSquare, Triangle, Target, Users } from 'lucide-react';
 import { NAV_ITEMS } from '../../data/siteData';
 import { FestivalLogoOverlay, FestivalHeaderStrip } from './FestivalTheme';
 
-const iconMap = { Landmark, Phone, Calendar, Database, Layers, MapPin, Triangle, Target, Users };
+const iconMap = { Landmark, Phone, Calendar, Database, Layers, MapPin, MessageSquare, Triangle, Target, Users };
 
 function AcennaLogo() {
   return (
@@ -97,7 +97,7 @@ function DropdownAnalytics({ items, activePath, onClose }) {
     <div
       className="absolute top-full left-0 pt-3.5 z-50 dropdown-enter"
       role="menu"
-      aria-label="Analytics Driven Collection submenu"
+      aria-label="Collection & Recovery Solutions submenu"
     >
       {/* Triangular Arrow Indicator */}
       <div className="absolute top-2 left-14 w-3.5 h-3.5 bg-white rotate-45 rounded-[2px] shadow-sm border-l border-t border-gray-100" aria-hidden="true"></div>

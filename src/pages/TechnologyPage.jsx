@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Database, BarChart3, Shield, Zap, Globe, Lock } from 'lucide-react';
 import SEOHead from '../components/seo/SEOHead';
 import { BreadcrumbSchema } from '../components/seo/StructuredData';
-import Breadcrumb from '../components/ui/Breadcrumb';
 
 export default function TechnologyPage() {
   return (
@@ -11,9 +10,7 @@ export default function TechnologyPage() {
       <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Technology' }]} />
       <section className="bg-white py-16 lg:py-20">
         <div className="section-container">
-          <Breadcrumb items={[{ label: 'Technology' }]} />
           <div className="max-w-4xl mb-12">
-            <p className="text-[#386CFE] text-sm font-semibold uppercase tracking-wider mb-3">Technology</p>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Data-driven recovery, powered by technology.</h1>
             <p className="text-gray-600 text-lg leading-relaxed">Our technology platform underpins every recovery operation — from intelligent account segmentation and automated campaign management to real-time field tracking and compliance monitoring.</p>
           </div>

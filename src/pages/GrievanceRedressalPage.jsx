@@ -1,5 +1,4 @@
 import SEOHead from '../components/seo/SEOHead';
-import Breadcrumb from '../components/ui/Breadcrumb';
 
 export default function GrievanceRedressalPage() {
   return (
@@ -11,7 +10,6 @@ export default function GrievanceRedressalPage() {
       />
       <section className="bg-white py-16 lg:py-20">
         <div className="section-container">
-          <Breadcrumb items={[{ label: 'Grievance Redressal Mechanism' }]} />
           <div className="max-w-3xl">
             <h1 className="text-4xl font-bold text-gray-900 mb-6">Grievance Redressal Mechanism</h1>
             <div className="prose prose-gray max-w-none space-y-6 text-gray-600">

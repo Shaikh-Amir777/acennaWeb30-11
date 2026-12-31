@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Building2, Briefcase, ShieldCheck, ArrowRight } from 'lucide-react';
 import SEOHead from '../components/seo/SEOHead';
-import Breadcrumb from '../components/ui/Breadcrumb';
 
 const PARTNER_CATEGORIES = [
   {
@@ -34,7 +33,6 @@ export default function PartnersPage() {
       />
       <section className="bg-white py-16 lg:py-20">
         <div className="section-container">
-          <Breadcrumb items={[{ label: 'Partners' }]} />
           <div className="max-w-3xl mb-12">
             <h1 className="text-4xl font-bold text-gray-900 mb-6">Our Partners</h1>
             <p className="text-gray-600 text-lg leading-relaxed">
